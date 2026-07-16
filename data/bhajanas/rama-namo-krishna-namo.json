@@ -2,7 +2,7 @@
   "title": "ಶ್ರೀರಾಮ ನಮೋ ಕೃಷ್ಣ ನಮೋ",
   "fonts": {
     "subheading": "NotoSans",
-    "paragraph": "NudiParijathaBold"
+    "paragraph": "NotoSerif"
   },
   "content": [
     {
@@ -122,7 +122,7 @@
       "title": "ಶ್ರೀರಾಮ ಕೃಷ್ಣ ಭಜನೆ",
       "fonts": {
         "subheading": "NotoSans",
-        "paragraph": "NudiParijathaBold"
+        "paragraph": "NotoSerif"
       },
       "content": [
         {
