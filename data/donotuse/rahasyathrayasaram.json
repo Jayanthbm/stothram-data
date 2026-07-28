@@ -1,25 +1,90 @@
 {
   "title": "ರಹಸ್ಯತ್ರಯಸಾರಂ",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "rahasyathrayasaram",
+    "title": "ರಹಸ್ಯತ್ರಯಸಾರಂ",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಮಣಿವರ ಇವಶೌರೇಃ ನಿತ್ಯಹೃದ್ಯೋಪಿ ಜೀವಃ।",
         "ಕಲುಷಮತಿರವಿಂದನ್ ಕಿಂಕರತ್ವಾಧಿರಾಜ್ಯಂ",
         "ವಿಧಿಪರಿಣತಿ ಭೇದಾತ್ ವೀಕ್ಷಿತಸ್ಥೇನಕಾಲೇ ",
         "ಗುರುಪರಿಷದುಪಜ್ಞಂ ಪ್ರಾಪ್ಯ ಗೋಪಾಯತಿಸ್ತ್ವಂನ"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನಿರ್ವಿಷ್ಟಂ ಯತಿ ಸಾರ್ವಭೌಮವ ಚಸಾಮಾವೃತ್ತಿಭಿರ್ಯೌವನಂ",
         "ನಿರ್ಧೂತೇತರ ಪಾರತಂತ್ರ್ಯ ನಿರಯಾ ನೀತಾಸ್ಸುಖಂ ವಾಸರಾಃ ।",
         "ಅಂಗೀಕೃತ್ಯ ಸತಾಂ ಪ್ರಸತ್ತಿಮಸತಾಂ ಗರ್ವೋಪಿ ನಿರ್ವಾಪಿತಃ",
         "ಶೇಷಾಯುಷ್ಯಪಿ ಶೇಷದಂಪತಿದಯಾ ದೀಕ್ಷಾಮುದೀಕ್ಷಾಮಹೇ",
         "ರಹಸ್ಯತ್ರಯಸಾರೋಯಂ ವೇಂಕಟೇಶ ವಿಪಶ್ಚಿತಾ",
         "ಶರಣ್ಯದಂಪತಿವಿದಾಂ ಸಂಮತಸ್ಸಮಗೃಹ್ಯತ"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
+  ]
+}

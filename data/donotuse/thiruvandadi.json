@@ -1,14 +1,64 @@
 {
   "title": "ತಿರುವಂದಾದಿ",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "thiruvandadi",
+    "title": "ತಿರುವಂದಾದಿ",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶೆನಾಲ್ ಕುಡೈಯಾಂ ಇರುಂದಾಲ್ ಶಿಂಗಾಸನಮಾಂ।",
         "ಶ್ನಿನ್ನಾಲ್ ಮರವಡಿಯಾಂ ನೀಳ್ ಕಡಲುಳ್",
         "ಎನ್ನುಂ ಪುಣ್ಯಯಾಂ ಮಣಿವಿಳಕ್ಕಾಂ ಪೂಂಪಟ್ಟಾಂ ಪುಲ್ಟುಂ ಅಣ್ನೆಯಾಮ್ ತಿರುಮಾರ್ಕ್ಕರವು"
-      ]
-    
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
+  ]
+}

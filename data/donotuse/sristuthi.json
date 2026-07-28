@@ -1,12 +1,63 @@
 {
   "title": "ಶ್ರೀ ಸ್ತುತಿ",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "sristuthi",
+    "title": "ಶ್ರೀ ಸ್ತುತಿ",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನಮಾಮಿ ಸರ್ವ ಲೋಕಾನಾಂ ಜನನೀಂ ಅಬ್ಬಿಸಂಭವಾಂ।",
         "ಶ್ರಿಯಮುನ್ನಿದ್ರ ಪದ್ಮಾಕ್ಷೀಂ ವಿಷ್ಣುವಕ್ಷಃಸ್ಥಲೇ ಸ್ಥಿತಾಂ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
+  ]
+}

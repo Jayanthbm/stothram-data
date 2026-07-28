@@ -1,21 +1,86 @@
 {
   "title": "ಮಹಾಭಾರತಂ",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "mahabharatham",
+    "title": "ಮಹಾಭಾರತಂ",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನಮಾಮಿ ಸರ್ವ ಲೋಕಾನಾಂ ಜನನೀಂ ಅಬ್ಬಿಸಂಭವಾಂ।",
         "ಶ್ರಿಯಮುನ್ನಿದ್ರ ಪದ್ಮಾಕ್ಷೀಂ ವಿಷ್ಣುವಕ್ಷಃಸ್ಥಲೇ ಸ್ಥಿತಾಂ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಇದಂ ಮಯಾ ತೇ ಪರಿಕೀರ್ತಿತಂ ಮಹತ್",
         "ಶ್ರೀಕೃಷ್ಣಮಾಹಾತ್ಮ್ಯಾ ಅಪಾರಮದ್ಭುತಂ",
         "ಶೃಣ್ವನ್ ಪಠನ್ನಾಶು ಸಮಾಪ್ನುಯಾತ್ ಫಲಂ",
         "ಯಚ್ಚಾಪಿ ಲೋಕೇಷು ಸುದರ್ಲಭಂ ಮಹತ್ ।।"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
+  ]
+}

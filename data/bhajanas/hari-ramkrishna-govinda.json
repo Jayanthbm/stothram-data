@@ -1,45 +1,134 @@
 {
   "title": "ಹರಿ ರಾಮ ಕೃಷ್ಣ ಗೋವಿಂದ ನಾರಾಯಣ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "hari-ramkrishna-govinda",
+    "title": "ಹರಿ ರಾಮ ಕೃಷ್ಣ ಗೋವಿಂದ ನಾರಾಯಣ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಹರಿ ರಾಮ ಕೃಷ್ಣ ಗೋವಿಂದ ನಾರಾಯಣ",
         "ಹರಿ ರಾಮ ಕೃಷ್ಣ ಗೋವಿಂದ ನಾರಾಯಣ",
         "ಹರಿ ಕೃಷ್ಣ ರಾಮ ಗೋವಿಂದ ನಾರಾಯಣ",
         "ಹರಿ ರಾಮ ಕೃಷ್ಣ ಗೋವಿಂದ ನಾರಾಯಣ ||ಪ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಹರಿ ದಶರಥ ನಂದನ ನಾರಾಯಣ",
         "ಹರಿ ದಶರಥ ನಂದನ ನಾರಾಯಣ",
         "ಹರಿ ವಸುಮತಿ ಪಾಲನ ನಾರಾಯಣ",
         "ಹರಿ ವಸುಮತಿ ಪಾಲನ ನಾರಾಯಣ ||1||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಹರಿ ವಾಲಿ ಮರ್ದನ ನಾರಾಯಣ",
         "ಹರಿ ವಾಲಿ ಮರ್ದನ ನಾರಾಯಣ",
         "ಹರಿ ವಾನರ ಪೋಷಕ ನಾರಾಯಣ",
         "ಹರಿ ವಾನರ ಪೋಷಕ ನಾರಾಯಣ ||2||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ರಾವಣ ಮರ್ದನ ನಾರಾಯಣ",
         "ಹರಿ ರಾವಣ ಮರ್ದನ ನಾರಾಯಣ",
         "ರಾಜ್ಯ ವಿಭೀಷಣ ನಾರಾಯಣ",
         "ಹರಿ ರಾಜ್ಯ ವಿಭೀಷಣ ನಾರಾಯಣ ||3||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
+  ]
+}

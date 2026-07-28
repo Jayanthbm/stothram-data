@@ -1,5 +1,42 @@
 {
   "title": "ಅಮಲನಾದಿಪಿರಾನ್",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "alaipayudhe",
+    "title": "ಅಮಲನಾದಿಪಿರಾನ್",
+    "category": "krishnanamamruthaseason01",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "subheading",
@@ -12,27 +49,60 @@
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಲೈ ಪಾಯುದೇ ಕಣ್ಣಾ ಎನ್ ಮನಂ ಮಿಗ ಅಲೈ ಪಾಯುದೇ",
         "ಅಲೈ ಪಾಯುದೇ ಕಣ್ಣಾ ಎನ್ ಮನಂ ಮಿಗ ಅಲೈ ಪಾಯುದೇ",
         "ಉನ್ ಆನಂದ ಮೋಹನ ವೇಣುಗಾನ ಮದಿಲ್",
         "ಯೋ ನಿಶ್ಚಿಕಾಯ ಮನವೈ ಮುನಿವಾಹನಂ ತಂ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನಿಳೈ ಪೇಯರಾದು ……………………    2 adi talas",
         "ನಿಳೈ ಪೇಯರಾದು  ಶಿಲೈ ಪೋಲವೇ ನಿನ್ಡ್ರ",
         "ನಿಳೈ ಪೇಯರಾದು  ಶಿಲೈ ಪೋಲವೇ ನಿನ್ಡ್ರ ",
         "ನಿಳೈ ಪೇಯರಾದು  ಶಿಲೈ ಪೋಲವೇ ನಿನ್ಡ್ರ",
         "ನೇರಮಾ ವದರಿಯಾ ಮಲೇ ಮಿಗ ವಿನೋದಮಾನ ಮುರಳೀಧರ ",
         "ನೇರಮಾ ವದರಿಯಾ ಮಲೇ ಮಿಗ ವಿನೋದಮಾನ ಮುರಳೀಧರ ಎನ್ ಮನಂ"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ತೆಲಿಂದ ನಿಳವು ಪಟ್ಟಪ್ಪಗಲ್ ಪೋಲ್ ಎರಿಯುದೇ  ",
         "ತೆಲಿಂದ ನಿಳವು ಪಟ್ಟಪ್ಪಗಲ್ ಪೋಲ್ ಎರಿಯುದೇ",
         "ದಿಕ್ಕೈ ನೋಕ್ಕಿ ಎನ್ನಿರು ಪುರುವಮ್ ನೆರಿಯುದೇ",
@@ -58,7 +128,16 @@
         "ಅಲೈ ಪಾಯುದೇ ಕಣ್ಣಾ ಎನ್ ಮನಂ ಮಿಗ ಅಲೈ ಪಾಯುದೇ",
         "ಉನ್ ಆನಂದ ಮೋಹನ ವೇಣುಗಾನ ಮದಿಲ್",
         "ಅಲೈ ಪಾಯುದೇ ಕಣ್ಣಾ  ಆ  ಆ ಆ ಆ ಆ ಆ ಆ ಆ"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
   ]
 }
