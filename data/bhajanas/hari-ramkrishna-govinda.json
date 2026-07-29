@@ -21,7 +21,9 @@
     "text": [
       "kn"
     ],
-    "transliterations": [],
+    "transliterations": [
+      "en"
+    ],
     "meanings": [
       "kn",
       "en"
@@ -51,7 +53,16 @@
         "ಹರಿ ಕೃಷ್ಣ ರಾಮ ಗೋವಿಂದ ನಾರಾಯಣ",
         "ಹರಿ ರಾಮ ಕೃಷ್ಣ ಗೋವಿಂದ ನಾರಾಯಣ ||ಪ||"
       ],
-      "transliterations": {},
+      "transliterations": {
+        "en": {
+          "text": [
+            "Hari Raama Krishna Govinda Naaraayana",
+            "Hari Raama Krishna Govinda Naaraayana",
+            "Hari Krishna Raama Govinda Naaraayana",
+            "Hari Raama Krishna Govinda Naaraayana ||P||"
+          ]
+        }
+      },
       "meanings": {
         "kn": {
           "text": []
@@ -74,7 +85,16 @@
         "ಹರಿ ವಸುಮತಿ ಪಾಲನ ನಾರಾಯಣ",
         "ಹರಿ ವಸುಮತಿ ಪಾಲನ ನಾರಾಯಣ ||1||"
       ],
-      "transliterations": {},
+      "transliterations": {
+        "en": {
+          "text": [
+            "Hari Dasharatha Nandana Naaraayana",
+            "Hari Dasharatha Nandana Naaraayana",
+            "Hari Vasumati Paalana Naaraayana",
+            "Hari Vasumati Paalana Naaraayana ||1||"
+          ]
+        }
+      },
       "meanings": {
         "kn": {
           "text": []
@@ -97,7 +117,16 @@
         "ಹರಿ ವಾನರ ಪೋಷಕ ನಾರಾಯಣ",
         "ಹರಿ ವಾನರ ಪೋಷಕ ನಾರಾಯಣ ||2||"
       ],
-      "transliterations": {},
+      "transliterations": {
+        "en": {
+          "text": [
+            "Hari Vaali Mardana Naaraayana",
+            "Hari Vaali Mardana Naaraayana",
+            "Hari Vaanara Poshaka Naaraayana",
+            "Hari Vaanara Poshaka Naaraayana ||2||"
+          ]
+        }
+      },
       "meanings": {
         "kn": {
           "text": []
@@ -120,7 +149,16 @@
         "ರಾಜ್ಯ ವಿಭೀಷಣ ನಾರಾಯಣ",
         "ಹರಿ ರಾಜ್ಯ ವಿಭೀಷಣ ನಾರಾಯಣ ||3||"
       ],
-      "transliterations": {},
+      "transliterations": {
+        "en": {
+          "text": [
+            "Raavana Mardana Naaraayana",
+            "Hari Raavana Mardana Naaraayana",
+            "Raajya Vibheeshana Naaraayana",
+            "Hari Raajya Vibheeshana Naaraayana ||3||"
+          ]
+        }
+      },
       "meanings": {
         "kn": {
           "text": []
