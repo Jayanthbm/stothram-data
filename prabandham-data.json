@@ -4,31 +4,31 @@
       "id": 1,
       "title": "Amaladipiran",
       "displayTitle": "ಅಮಲನಾದಿಪಿರಾನ್",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/data/prabandham/amaladipiran.json"
+      "dataUrl": "/data/prabandham/amaladipiran"
     },
     {
       "id": 2,
       "title": "KanninunShiruttamb",
       "displayTitle": "ಕಣ್ಣಿನುಣ್ ಶಿರುತ್ತಾಮ್ಬು",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/data/prabandham/kanninun-shiruttamb.json"
+      "dataUrl": "/data/prabandham/kanninun-shiruttamb"
     },
     {
       "id": 3,
       "title": "Tirupalland",
       "displayTitle": "ತಿರುಪ್ಪಲ್ಲಾಂಡು",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/data/prabandham/tirupalland.json"
+      "dataUrl": "/data/prabandham/tirupalland"
     },
     {
       "id": 4,
       "title": "Tirupalliyucchi",
       "displayTitle": "ತಿರುಪ್ಪಳ್ಳಿಯೆಳುಚ್ಚಿ",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/data/prabandham/tirupalliyucchi.json"
+      "dataUrl": "/data/prabandham/tirupalliyucchi"
     },
     {
       "id": 5,
       "title": "Tiruppavai",
       "displayTitle": "ತಿರುಪ್ಪಾವೈ",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/data/prabandham/tiruppavai.json"
+      "dataUrl": "/data/prabandham/tiruppavai"
     }
   ]
 }

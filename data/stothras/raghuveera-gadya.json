@@ -1,456 +1,1947 @@
 {
   "title": "ಶ್ರೀ ರಘುವೀರ ಗದ್ಯಂ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "raghuveera-gadya",
+    "title": "ಶ್ರೀ ರಘುವೀರ ಗದ್ಯಂ",
+    "category": "stothras",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶ್ರೀಮಾನ್ ವೇಂಕಟನಾಥಾರ್ಯಃ ಕವಿತಾರ್ಕಿಕಕೇಸರೀ |",
         "ವೇದಾಂತಾಚಾರ್ಯವರ್ಯೋ ಮೇ ಸನ್ನಿಧತ್ತಾಂ ಸದಾ ಹೃದಿ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಜಯತ್ಯಾಶ್ರಿತಸಂತ್ರಾಸ ಧ್ವಾಂತವಿಧ್ವಂಸನೋದಯಃ |",
         "ಪ್ರಭಾವಾನ್ ಸೀತಯಾ ದೇವ್ಯಾ ಪರಮವ್ಯೋಮಭಾಸ್ಕರಃ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಜಯ ಜಯ ಮಹಾವೀರ ಮಹಾಧೀರ ಧೌರೇಯ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಜಯ ಜಯ ಮಹಾವೀರ ಮಹಾಧೀರ ಧೌರೇಯ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ದೇವಾಸುರ ಸಮರ ಸಮಯ ಸಮುದಿತ ನಿಖಿಲ ನಿರ್ಜರ ನಿರ್ಧಾರಿತ ನಿರವಧಿಕ ಮಾಹಾತ್ಮ್ಯ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ದಶವದನ ದಮಿತ ದೈವತ ಪರಿಷದಭ್ಯರ್ಥಿತ ದಾಶರಥಿ ಭಾವ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ದಶವದನ ದಮಿತ ದೈವತ ಪರಿಷದಭ್ಯರ್ಥಿತ ದಾಶರಥಿ ಭಾವ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ದಿನಕರ ಕುಲ ಕಮಲ ದಿವಾಕರ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ದಿನಕರ ಕುಲ ಕಮಲ ದಿವಾಕರ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ದಿವಿಷದಧಿಪತಿ ರಣ ಸಹಚರಣ ಚತುರ ದಶರಥ ಚರಮ ಋಣವಿಮೊಚನ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ದಿವಿಷದಧಿಪತಿ ರಣ ಸಹಚರಣ ಚತುರ ದಶರಥ ಚರಮ ಋಣವಿಮೊಚನ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಕೋಸಲ ಸುತಾ ಕುಮಾರ ಭಾವ ಕಂಚುಕಿತ ಕಾರಣಾಕಾರ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಕೋಸಲ ಸುತಾ ಕುಮಾರ ಭಾವ ಕಂಚುಕಿತ ಕಾರಣಾಕಾರ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಕೌಮಾರ ಕೇಳಿ ಗೋಪಾಯಿತ ಕೌಶಿಕಾಧ್ವರ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಕೌಮಾರ ಕೇಳಿ ಗೋಪಾಯಿತ ಕೌಶಿಕಾಧ್ವರ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ರಣಾಧ್ವರ ಧುರ್ಯ ಭವ್ಯ ದಿವ್ಯಾಸ್ತ್ರ ಬೃಂದ ವಂದಿತ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ರಣಾಧ್ವರ ಧುರ್ಯ ಭವ್ಯ ದಿವ್ಯಾಸ್ತ್ರ ಬೃಂದ ವಂದಿತ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಪ್ರಣತ ಜನ ವಿಮತ ವಿಮಥನ ದುರ್ಲಲಿತ ದೋರ್ಲಳಿತ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪ್ರಣತ ಜನ ವಿಮತ ವಿಮಥನ ದುರ್ಲಲಿತ ದೋರ್ಲಳಿತ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ತನುತರ ವಿಶಿಖ ವಿತಾಡನ ವಿಘಟಿತ ವಿಶರಾರು ಶರಾರು ತಾಟಕಾ ತಾಟಕೇಯ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ತನುತರ ವಿಶಿಖ ವಿತಾಡನ ವಿಘಟಿತ ವಿಶರಾರು ಶರಾರು ತಾಟಕಾ ತಾಟಕೇಯ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಜಡಕಿರಣ ಶಕಲಧರ ಜಟಿಲ ನಟಪತಿ ಮಕುಟ ತಟ ನಟನ ಪಟುವಿಬುಧ ಸರಿದತಿ ಬಹುಳ ಮಧುಗಳನ ಲಲಿತಪದ"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ನಳಿನರಜ ಉಪಮೃದಿತ ನಿಜವೃಜಿನ ಜಹದುಪಲ ತನುರುಚಿರ ಪರಮ ಮುನಿವರ ಯುವತಿ ನುತ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ನಳಿನರಜ ಉಪಮೃದಿತ ನಿಜವೃಜಿನ ಜಹದುಪಲ ತನುರುಚಿರ ಪರಮ ಮುನಿವರ ಯುವತಿ ನುತ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಕುಶಿಕ ಸುತ ಕಥಿತ ವಿದಿತ ನವ ವಿವಿಧ ಕಥ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಕುಶಿಕ ಸುತ ಕಥಿತ ವಿದಿತ ನವ ವಿವಿಧ ಕಥ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಮೈಥಿಲ ನಗರ ಸುಲೋಚನಾ ಲೋಚನ ಚಕೋರ ಚಂದ್ರ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಮೈಥಿಲ ನಗರ ಸುಲೋಚನಾ ಲೋಚನ ಚಕೋರ ಚಂದ್ರ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಖಂಡಪರಶು ಕೋದಂಡ ಪ್ರಕಾಂಡ ಖಂಡನ ಶೌಂಡ ಭುಜದಂಡ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಖಂಡಪರಶು ಕೋದಂಡ ಪ್ರಕಾಂಡ ಖಂಡನ ಶೌಂಡ ಭುಜದಂಡ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಚಂಡಕರ ಕಿರಣ ಮಂಡಲ ಬೋಧಿತ ಪುಂಡರೀಕ ವನ ರುಚಿ ಲುಂಟಾಕ ಲೋಚನ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಚಂಡಕರ ಕಿರಣ ಮಂಡಲ ಬೋಧಿತ ಪುಂಡರೀಕ ವನ ರುಚಿ ಲುಂಟಾಕ ಲೋಚನ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಮೋಚಿತ ಜನಕ ಹೃದಯ ಶಂಕಾತಂಕ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಮೋಚಿತ ಜನಕ ಹೃದಯ ಶಂಕಾತಂಕ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಪರಿಹೃತ ನಿಖಿಲ ನರಪತಿ ವರಣ ಜನಕ ದುಹಿತೃ ಕುಚತಟ ವಿಹರಣ ಸಮುಚಿತ ಕರತಲ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪರಿಹೃತ ನಿಖಿಲ ನರಪತಿ ವರಣ ಜನಕ ದುಹಿತೃ ಕುಚತಟ ವಿಹರಣ ಸಮುಚಿತ ಕರತಲ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶತಕೋಟಿ ಶತಗುಣ ಕಠಿನ ಪರಶುಧರ ಮುನಿವರ ಕರಧೃತ ದುರವನ ಮತಮನಿಜ ಧನುರಾಕರ್ಷಣ ಪ್ರಕಾಶಿತ ಪಾರಮೇಷ್ಠ್ಯ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕ್ರತುಹರ ಶಿಖರಿ ಕಂತುಕ ವಿಹೃತ್ಯುನ್ಮುಖ ಜಗದರುಂತುದ ಜಿತಹರಿ ದಂತಿ ದಂತ ದಂತುರ ದಶವದನ ದಮನ ಕುಶಲ ದಶಶತಭುಜ ಮುಖ ನೃಪತಿಕುಲ ರುಧಿರ ಝರ ಭರಿತ ಪೃಥುತರ ತಟಾಕ ತರ್ಪಿತ ಪಿತೃಕ ಧೃಗುಪತಿ ಸುಗತಿ ವಿಹತಿಕರ ನತ ಪರುಡಿಷು ಪರಿಘ !,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಅನೃತ ಭಯ ಮುಷಿತ ಹೃದಯ ಪಿತೃ ವಚನ ಪಾಲನ ಪ್ರತಿಜ್ಞಾವಜ್ಞಾತ ಯೌವರಾಜ್ಯ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅನೃತ ಭಯ ಮುಷಿತ ಹೃದಯ ಪಿತೃ ವಚನ ಪಾಲನ ಪ್ರತಿಜ್ಞಾವಜ್ಞಾತ ಯೌವರಾಜ್ಯ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ನಿಷಾದ ರಾಜ ಸೌಹೃದ ಸೂಚಿತ ಸೌಶೀಲ್ಯ ಸಾಗರ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ನಿಷಾದ ರಾಜ ಸೌಹೃದ ಸೂಚಿತ ಸೌಶೀಲ್ಯ ಸಾಗರ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಭರದ್ವಾಜ ಶಾಸನ ಪರಿಗೃಹೀತ ವಿಚಿತ್ರ ಚಿತ್ರಕೂಟ ಗಿರಿ ಕಟಕ ತಟ ರಮ್ಯಾವಸಥ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಭರದ್ವಾಜ ಶಾಸನ ಪರಿಗೃಹೀತ ವಿಚಿತ್ರ ಚಿತ್ರಕೂಟ ಗಿರಿ ಕಟಕ ತಟ ರಮ್ಯಾವಸಥ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಅನನ್ಯಶಾಸನೀಯ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅನನ್ಯಶಾಸನೀಯ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪ್ರಣತ ಭರತ ಮಕುಟತಟ ಸುಘಟಿತ ಪಾದುಕಾಗ್ರ್ಯಾಭಿಷೇಕ, ನಿರ್ವರ್ತಿತ ಸರ್ವಲೋಕ ಯೋಗಕ್ಷೇಮ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪಿಶಿತ ರುಚಿ ವಿಹಿತ ದುರಿತ ವಲಮಥನ ತನಯ ಬಲಿಭುಗನುಗತಿ ಸರಭಸ ಶಯನ ತೃಣ ಶಕಲ ಪರಿಪತನ ಭಯ ಚಕಿತ ಸಕಲ ಸುರ ಮುನಿವರ ಬಹುಮತ ಮಹಾಸ್ತ್ರ ಸಾಮರ್ಥ್ಯ !,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ದ್ರುಹಿಣ ಹರ ವಲಮಥನ ದುರಾರಕ್ಷ ಶರಲಕ್ಷ !"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ದಂಡಕಾ ತಪೋವನ ಜಂಗಮ ಪಾರಿಜಾತ !"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿರಾಧ ಹರಿಣ ಶಾರ್ದೂಲ !"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಲುಳಿತ ಬಹುಫಲ ಮಖ ಕಲಮ ರಜನಿಚರ ಮೃಗ ಮೃಗಯಾರಂಭ ಸಂಸ್ಕೃತ ಚೀರಭ್ಯದನುರೋಧ !"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ತ್ರಿಶಿರಃ ಶಿರಸ್ತ್ರಿತಯ ತಿಮಿರ ನಿರಾಸ ವಾಸರಕರ !"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ದೂಷಣ ಜಲನಿಧಿ ಶೋಷಣ ತೋಷಿತ ಋಷಿಗಣ ಘೋಷಿತ ವಿಜಯ ಘೋಷಣ !"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಖರತರ ಖರ ತರು ಖಂಡನ ಚಂಡ ಪವನ !"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ದ್ವಿಸಪ್ತ ರಕ್ಷಃಸಹಸ್ರ ನಳವನ ವಿಲೋಲನ ಮಹಾಕಲಭ !"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಅಸಹಾಯ ಶೂರ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅಸಹಾಯ ಶೂರ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಅನಪಾಯ ಸಾಹಸ"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅನಪಾಯ ಸಾಹಸ"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಮಹಿತ ಮಹಾಮೃಥ ದರ್ಶನ ಮುದಿತ ಮೈಥಿಲೀ ದೃಢತರ ಪರಿರಂಭಣ ವಿಭವ ವಿರೋಪಿತ ವಿಕಟ ವೀರವ್ರಣ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಮಾರೀಚ ಮಾಯಾ ಮೃಗ ಚರ್ಮ ಪರಿಕರ್ಮಿತ ನಿರ್ಭರ ದರ್ಭಾಸ್ತರಣ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಮಾರೀಚ ಮಾಯಾ ಮೃಗ ಚರ್ಮ ಪರಿಕರ್ಮಿತ ನಿರ್ಭರ ದರ್ಭಾಸ್ತರಣ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಕ್ರಮ ಯಶೋ ಲಾಭ ವಿಕ್ರೀತ ಜೀವಿತ ಗೃಧ್ರರಾಜ ದೇಹ ದಿಧಕ್ಷಾ ಲಕ್ಷಿತ ಭಕ್ತಜನ ದಾಕ್ಷಿಣ್ಯ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಕಲ್ಪಿತ ವಿಬುಧಭಾವ ಕಬಂಧಾಭಿನಂದಿತ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಕಲ್ಪಿತ ವಿಬುಧಭಾವ ಕಬಂಧಾಭಿನಂದಿತ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಅವಂಧ್ಯ ಮಹಿಮ ಮುನಿಜನ ಭಜನ ಮುಷಿತ ಹೃದಯ ಕಲುಷ ಶಬರೀ ಮೋಕ್ಷ ಸಾಕ್ಷಿಭೂತ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅವಂಧ್ಯ ಮಹಿಮ ಮುನಿಜನ ಭಜನ ಮುಷಿತ ಹೃದಯ ಕಲುಷ ಶಬರೀ ಮೋಕ್ಷ ಸಾಕ್ಷಿಭೂತ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಪ್ರಭಂಜನ ತನಯ ಭಾವುಕ ಭಾಷಿತ ರಂಜಿತ ಹೃದಯ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪ್ರಭಂಜನ ತನಯ ಭಾವುಕ ಭಾಷಿತ ರಂಜಿತ ಹೃದಯ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ತರಣಿಸುತ ಶರಣಾಗತಿ ಪರತಂತ್ರೀಕೃತ ಸ್ವಾತಂತ್ರ್ಯ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ತರಣಿಸುತ ಶರಣಾಗತಿ ಪರತಂತ್ರೀಕೃತ ಸ್ವಾತಂತ್ರ್ಯ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ದೃಢಘಟಿತ ಕೈಲಾಸ ಕೋಟಿ ವಿಕಟ ದುಂದುಭಿ ಕಂಕಾಳ ಕೂಟ ದೂರ ವಿಕ್ಷೇಪ ದಕ್ಷ ದಕ್ಷಿಣೇತರ ಪಾದಾಂಗುಷ್ಠ ದರಚಲನ ವಿಶ್ವಸ್ತ ಸುಹೃದಾಶಯ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅತಿಪೃಥುಲ ಬಹು ವಿಟಪಿ ಗಿರಿ ಧರಣಿ ವಿವರ ಯುಗ ಪದುದಯ ವಿವೃತ ಚಿತ್ರಪುಂಖ ವೈಚಿತ್ರ್ಯ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಪುಲ ಭುಜ ಶೈಲಮೂಲ ನಿಬಿಡ ನಿಪೀಡಿತ ರಾವಣ ರಣರಣಕ ಜನಕ ಚತುರುದಧಿ ವಿಹರಣ ಚತುರ ಕಪಿಕುಲಪತಿ ಹೃದಯ ವಿಶಾಲ ಶಿಲಾತಲ ದಾರಣ ದಾರುಣ ಶಿಲೀಮುಖ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಪಾರ ಪಾರಾವಾರ ಪರಿಖಾ ಪರಿವೃತ ಪರಪುರ ಪರಿಸೃತ ದವ ದಹನ ಜವನ ಪವನಭವ ಕಪಿವರ ಪರಿಷ್ವಂಗ ಭಾವಿತ ಸರ್ವಸ್ವ ದಾನ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಹಿತ ಸಹೋದರ ರಕ್ಷಃ ಪರಿಗ್ರಹ ವಿಸಂವಾದಿ ವಿವಿಧ ಸಚಿವ ವಿಪ್ರಲಂಭ ಸಮಯ ಸಂರಂಭ ಸಮುಜ್ಜೃಂಭಿತ ಸರ್ವೇಶ್ವರ ಭಾವ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಸಕೃತ್ಪ್ರಪನ್ನ ಜನ ಸಂರಕ್ಷಣ ದೀಕ್ಷಿತ ವೀರ, ಸತ್ಯವ್ರತ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸಕೃತ್ಪ್ರಪನ್ನ ಜನ ಸಂರಕ್ಷಣ ದೀಕ್ಷಿತ ವೀರ, ಸತ್ಯವ್ರತ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಪ್ರತಿಶಯನ ಭೂಮಿಕಾ ಭೂಷಿತ ಪಯೋಧಿ ಪುಳಿನ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪ್ರತಿಶಯನ ಭೂಮಿಕಾ ಭೂಷಿತ ಪಯೋಧಿ ಪುಳಿನ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಪ್ರಳಯ ಶಿಖಿ ಪರುಷ ವಿಶಿಖ ಶಿಖಾ ಶೋಷಿತಾಕೂಪಾರ ವಾರಿಪೂರ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪ್ರಳಯ ಶಿಖಿ ಪರುಷ ವಿಶಿಖ ಶಿಖಾ ಶೋಷಿತಾಕೂಪಾರ ವಾರಿಪೂರ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪ್ರಬಲ ರಿಪು ಕಲಹ ಕುತುಕ ಚಟುಲ ಕಪಿಕುಲ ಕರತಲ ತೂಲಿತ ಹೃತ ಗಿರಿ ನಿಕರ ಸಾಧಿತ ಸೇತುಪಥ ಸೀಮಾ ಸೀಮಂತಿತ ಸಮುದ್ರ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ದ್ರುತಗತಿ ತರುಮೃಗ ವರೂಥಿನೀ ನಿರುದ್ಧ ಲಂಕಾವರೋಧ ವೇಪಥು ಲಾಸ್ಯ ಲೀಲೋಪದೇಶ ದೇಶಿಕ ಧನುರ್ಜ್ಯಾಘೋಷ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಗಗನ ಚರ ಕನಕ ಗಿರಿ ಗರಿಮ ಧರ ನಿಗಮಮಯ ನಿಜ ಗರುಡ ಗರುದನಿಲ ಲವ ಗಳಿತ ವಿಷ ವದನ ಶರ ಕದನ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಕೃತಚರ ವನಚರ ರಣಕರಣ ವೈಲಕ್ಷ್ಯ ಕೂಣಿತಾಕ್ಷ ಬಹುವಿಧ ರಕ್ಷೋ ಬಲಾಧ್ಯಕ್ಷ ವಕ್ಷಃ ಕವಾಟ ಪಾಟನ ಪಟಿಮ ಸಾಟೋಪ ಕೋಪಾವಲೇಪ,"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕಟುರಟದಟನಿ ಟಂಕೃತಿ ಚಟುಲ ಕಠೋರ ಕಾರ್ಮುಖ ವಿನಿರ್ಗತ ವಿಶಂಕಟ ವಿಶಿಖ ವಿತಾಡನ ವಿಘಟಿತ ಮಕುಟ ವಿಹ್ವಲ ವಿಶ್ರವಸ್ತನಯ ವಿಶ್ರಮ ಸಮಯ ವಿಶ್ರಾಣನ ವಿಖ್ಯಾತ ವಿಕ್ರಮ !"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಕುಂಭಕರ್ಣ ಕುಲಗಿರಿ ವಿದಳನ ದಂಭೋಳಿ ಭೂತ ನಿಶ್ಶಂಕ ಕಂಕಪತ್ರ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಕುಂಭಕರ್ಣ ಕುಲಗಿರಿ ವಿದಳನ ದಂಭೋಳಿ ಭೂತ ನಿಶ್ಶಂಕ ಕಂಕಪತ್ರ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಅಪ್ರತಿದ್ವಂದ್ವ ಪೌರುಷ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅಪ್ರತಿದ್ವಂದ್ವ ಪೌರುಷ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ತ್ರ್ಯಂಬಕ ಸಮಧಿಕ ಘೋರಾಸ್ತ್ರಾಡಂಬರ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ತ್ರ್ಯಂಬಕ ಸಮಧಿಕ ಘೋರಾಸ್ತ್ರಾಡಂಬರ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಸಾರಥಿ ಹೃತ ರಥ ಸತ್ರಪ ಶಾತ್ರವ ಸತ್ಯಾಪಿತ ಪ್ರತಾಪ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸಾರಥಿ ಹೃತ ರಥ ಸತ್ರಪ ಶಾತ್ರವ ಸತ್ಯಾಪಿತ ಪ್ರತಾಪ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಶಿತ ಶರ ಕೃತ ಲವನ ದಶಮುಖ ಮುಖ ದಶಕ ನಿಪತನ ಪುನರುದಯ ದರ ಗಳಿತ ಜನಿತ ದರ ತರಳ ಹರಿಹಯ ನಯನ ನಳಿನವನ ರುಚಿ ಖಚಿತ ಖತಲ ನಿಪತಿತ ಸುರತರು ಕುಸುಮ ವಿತತಿ ಸುರಭಿತ ರಥ ಪಥ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಶಿತ ಶರ ಕೃತ ಲವನ ದಶಮುಖ ಮುಖ ದಶಕ ನಿಪತನ ಪುನರುದಯ ದರ ಗಳಿತ ಜನಿತ ದರ ತರಳ ಹರಿಹಯ ನಯನ ನಳಿನವನ ರುಚಿ ಖಚಿತ ಖತಲ ನಿಪತಿತ ಸುರತರು ಕುಸುಮ ವಿತತಿ ಸುರಭಿತ ರಥ ಪಥ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಅಖಿಲ ಜಗದಧಿಕ ಭುಜ ಬಲ ವರ ಬಲ ದಶ ಲಪನ ಲಪನ ದಶಕ ಲವನ ಜನಿತ ಕದನ ಪರವಶ ರಜನಿಚರ ಯುವತಿ ವಿಲಪನ ವಚನ ಸಮವಿಷಯ ನಿಗಮ ಶಿಖರ ನಿಕರ ಮುಖರ ಮುಖ ಮುನಿ ವರ ಪರಿಪಣಿತ !"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅಖಿಲ ಜಗದಧಿಕ ಭುಜ ಬಲ ವರ ಬಲ ದಶ ಲಪನ ಲಪನ ದಶಕ ಲವನ ಜನಿತ ಕದನ ಪರವಶ ರಜನಿಚರ ಯುವತಿ ವಿಲಪನ ವಚನ ಸಮವಿಷಯ ನಿಗಮ ಶಿಖರ ನಿಕರ ಮುಖರ ಮುಖ ಮುನಿ ವರ ಪರಿಪಣಿತ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಅಭಿಗತ ಶತಮಖ ಹುತವಹ ಪಿತೃಪತಿ ನಿರ್ಋತಿ ವರುಣ ಪವನ ಧನದ ಗಿರಿಶ ಮುಖ ಸುರಪತಿ ನುತಿ ಮುದಿತ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅಭಿಗತ ಶತಮಖ ಹುತವಹ ಪಿತೃಪತಿ ನಿರ್ಋತಿ ವರುಣ ಪವನ ಧನದ ಗಿರಿಶ ಮುಖ ಸುರಪತಿ ನುತಿ ಮುದಿತ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಅಮಿತ ಮತಿ ವಿಧಿ ವಿದಿತ ಕಥಿತ ನಿಜ ವಿಭವ ಜಲಧಿ ಪೃಷತ ಲವ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅಮಿತ ಮತಿ ವಿಧಿ ವಿದಿತ ಕಥಿತ ನಿಜ ವಿಭವ ಜಲಧಿ ಪೃಷತ ಲವ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ವಿಗತ ಭಯ ವಿಬುಧ ಪರಿಬೃಢ ವಿಬೋಧಿತ ವೀರಶಯನ ಶಾಯಿತ ವಾನರ ಪೃತನೌಘ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ವಿಗತ ಭಯ ವಿಬುಧ ಪರಿಬೃಢ ವಿಬೋಧಿತ ವೀರಶಯನ ಶಾಯಿತ ವಾನರ ಪೃತನೌಘ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಸ್ವ ಸಮಯ ವಿಘಟಿತ ಸುಘಟಿತ ಸಹೃದಯ ಸಹಧರ್ಮ ಚಾರಿಣೀಕ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸ್ವ ಸಮಯ ವಿಘಟಿತ ಸುಘಟಿತ ಸಹೃದಯ ಸಹಧರ್ಮ ಚಾರಿಣೀಕ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ವಿಭೀಷಣ ವಶಂವದೀಕೃತ ಲಂಕೈಶ್ವರ್ಯ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ವಿಭೀಷಣ ವಶಂವದೀಕೃತ ಲಂಕೈಶ್ವರ್ಯ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ನಿಷ್ಪನ್ನ ಕೃತ್ಯ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ನಿಷ್ಪನ್ನ ಕೃತ್ಯ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಖ ಪುಷ್ಟಿತ ರಿಪು ಪಕ್ಷ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಖ ಪುಷ್ಟಿತ ರಿಪು ಪಕ್ಷ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಪುಷ್ಪಕ ರಭಸ ಗತಿ ಗೋಷದೀಕೃತ ಗಗನಾರ್ಣವ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪುಷ್ಪಕ ರಭಸ ಗತಿ ಗೋಷದೀಕೃತ ಗಗನಾರ್ಣವ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಪ್ರತಿಜ್ಞಾರ್ಣವ ತರಣ ಕೃತ ಕ್ಷಣ ಭರತ ಮನೋರಥ ಸಂಹಿತ ಸಿಂಹಾಸನಾದಿರೂಢ,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪ್ರತಿಜ್ಞಾರ್ಣವ ತರಣ ಕೃತ ಕ್ಷಣ ಭರತ ಮನೋರಥ ಸಂಹಿತ ಸಿಂಹಾಸನಾದಿರೂಢ,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಸ್ವಾಮಿನ್ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸ್ವಾಮಿನ್ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ರಾಘವ ಸಿಂಹ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ರಾಘವ ಸಿಂಹ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಹಾಟಕ ಗಿರಿ ಕಟಕ ಲಡಹ ಪಾದ ಪೀಠ ನಿಕಟ ತಟಿ ಪರಿಲುಠಿತ ನಿಖಿಲ ನೃಪತಿ ಕಿರೀಟಿ ಕೋಟಿ ವಿವಿಧ ಮಣಿ ಗಣ ಕಿರಣ ನಿಕರ ನೀರಾಜಿತ ಚರಣ ರಾಜೀವ !,"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಹಾಟಕ ಗಿರಿ ಕಟಕ ಲಡಹ ಪಾದ ಪೀಠ ನಿಕಟ ತಟಿ ಪರಿಲುಠಿತ ನಿಖಿಲ ನೃಪತಿ ಕಿರೀಟಿ ಕೋಟಿ ವಿವಿಧ ಮಣಿ ಗಣ ಕಿರಣ ನಿಕರ ನೀರಾಜಿತ ಚರಣ ರಾಜೀವ !,"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ದಿವ್ಯಭೌಮಾಯೋಧ್ಯಾಧಿದೈವತ !"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ದಿವ್ಯಭೌಮಾಯೋಧ್ಯಾಧಿದೈವತ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಪಿತೃ ವಧ ಕುಪಿತ ಪರಶು ಧರ ಮುನಿ ವಿಹಿತ ನೃಪ ಹನನ ಕದನ ಪೂರ್ವ ತಾಲ ಪ್ರಭವ ಶತ ಗುಣ ಪ್ರತಿಷ್ಠಾಪಿತ ಧಾರ್ಮಿಕ ರಾಜವಂಶ !"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪಿತೃ ವಧ ಕುಪಿತ ಪರಶು ಧರ ಮುನಿ ವಿಹಿತ ನೃಪ ಹನನ ಕದನ ಪೂರ್ವ ತಾಲ ಪ್ರಭವ ಶತ ಗುಣ ಪ್ರತಿಷ್ಠಾಪಿತ ಧಾರ್ಮಿಕ ರಾಜವಂಶ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಶುಭ ಚರಿತ ರತ ಭರತ ಖರ್ವಿತ ಗರ್ವ ಗಂಧರ್ವ ಯೂಥ ಗೀತ ವಿಜಯ ಗಾಥಾ ಶತ"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಶುಭ ಚರಿತ ರತ ಭರತ ಖರ್ವಿತ ಗರ್ವ ಗಂಧರ್ವ ಯೂಥ ಗೀತ ವಿಜಯ ಗಾಥಾ ಶತ"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಶಾಸಿತ ಮಧುಸುತ ಶತ್ರುಘ್ನ ಸೇವಿತ !"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಶಾಸಿತ ಮಧುಸುತ ಶತ್ರುಘ್ನ ಸೇವಿತ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಕುಶ ಲವ ಪರಿಗೃಹೀತ ಕುಲ ಗಾಥಾ ವಿಶೇಷ !"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಕುಶ ಲವ ಪರಿಗೃಹೀತ ಕುಲ ಗಾಥಾ ವಿಶೇಷ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ವಿಧಿವಶ ಪರಿಣಮದಮರ ಭಣಿತಿ ಕವಿವರ ರಚಿತ ನಿಜ ಚರಿತ ನಿಬಂಧನ ನಿಶಮನ ನಿರ್ವೃತ !"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ವಿಧಿವಶ ಪರಿಣಮದಮರ ಭಣಿತಿ ಕವಿವರ ರಚಿತ ನಿಜ ಚರಿತ ನಿಬಂಧನ ನಿಶಮನ ನಿರ್ವೃತ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಪುನರುಪಸ್ಥಾಪಿತ ವಿಮಾನ ವರ ವಿಶ್ರಾಣನ ಪ್ರಿಣಿತ ವೈಶ್ರವಣ ವಿಶ್ರಾವಿತ ಯಶಃಪ್ರಪಂಚ !"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪುನರುಪಸ್ಥಾಪಿತ ವಿಮಾನ ವರ ವಿಶ್ರಾಣನ ಪ್ರಿಣಿತ ವೈಶ್ರವಣ ವಿಶ್ರಾವಿತ ಯಶಃಪ್ರಪಂಚ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಸರ್ವ ಜನ ಸಮ್ಮಾನಿತ !"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸರ್ವ ಜನ ಸಮ್ಮಾನಿತ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಪಂಚತಾಪನ್ನ ಮುನಿಕುಮಾರ ಸಂಜೀವನಾಮೃತ !"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪಂಚತಾಪನ್ನ ಮುನಿಕುಮಾರ ಸಂಜೀವನಾಮೃತ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ತ್ರೇತಾಯುಗ ಪ್ರವರ್ತಿತ ಕಾರ್ತಯುಗ ವೃತ್ತಾಂತ !"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ತ್ರೇತಾಯುಗ ಪ್ರವರ್ತಿತ ಕಾರ್ತಯುಗ ವೃತ್ತಾಂತ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಅವಿಕಲ ಬಹುಸುವರ್ಣ ಹಯಮಖ ಸಹಸ್ರ ನಿರ್ವಹಣ ನಿರ್ವತಿ್ರತ ನಿಜ ವರ್ಣಾಶ್ರಮಧರ್ಮ"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅವಿಕಲ ಬಹುಸುವರ್ಣ ಹಯಮಖ ಸಹಸ್ರ ನಿರ್ವಹಣ ನಿರ್ವತಿ್ರತ ನಿಜ ವರ್ಣಾಶ್ರಮಧರ್ಮ"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಸರ್ವ ಕರ್ಮ ಸಮಾರಾಧ್ಯ!"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸರ್ವ ಕರ್ಮ ಸಮಾರಾಧ್ಯ!"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಸನಾತನ ಧರ್ಮ !"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸನಾತನ ಧರ್ಮ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಸಾಕೇತ ಜನಪದ ಜನಿ ಧನಿಕ ಜಂಗಮ ತದಿತರ ಜಂತು ಜಾತ ದಿವ್ಯ ಗತಿ ದಾನ ದರ್ಶಿತ ನಿತ್ಯ ನಿಃಸೀಮ ವೈಭವ !"]
-    },
-     {
-      "type": "paragraph",
-      "lines": ["ಭವ ತಪನ ತಾಪಿತ ಭಕ್ತಜನ ಭದ್ರಾರಾಮ !"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸಾಕೇತ ಜನಪದ ಜನಿ ಧನಿಕ ಜಂಗಮ ತದಿತರ ಜಂತು ಜಾತ ದಿವ್ಯ ಗತಿ ದಾನ ದರ್ಶಿತ ನಿತ್ಯ ನಿಃಸೀಮ ವೈಭವ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಶ್ರೀ ರಾಮಭದ್ರ, ನಮಸ್ತೇ ಪುನಸ್ತೇ ನಮಃ ||"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಭವ ತಪನ ತಾಪಿತ ಭಕ್ತಜನ ಭದ್ರಾರಾಮ !"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಶ್ರೀ ರಾಮಭದ್ರ, ನಮಸ್ತೇ ಪುನಸ್ತೇ ನಮಃ ||"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಚತುರ್ಮುಖೇಶ್ವರಮುಖೈಃ ಪುತ್ರಪೌತ್ರಾದಿಶಾಲಿನೇ |",
         "ನಮಃ ಸೀತಾಸಮೇತಾಯ ರಾಮಾಯ ಗೃಹಮೇಧಿನೇ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕವಿಕಥಕಸಿಂಹ ಕಥಿತಂ ಕಠೋರ ಸುಕುಮಾರಗುಂಭ ಗಂಭೀರಮ್ |",
         "ಭವಭಯಭೇಷಜಮೇತತ್ ಪಠತ ಮಹಾವೀರವೈಭವಂ ಸುಧಿಯಃ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕವಿತಾರ್ಕಿಕಸಿಂಹಾಯ ಕಲ್ಯಾಣಗುಣಶಾಲಿನೇ |",
         "ಶ್ರೀಮತೇ ವೇಂಕಟೇಶಾಯ ವೇದಾಂತಗುರವೇ ನಮಃ"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
   ]
 }

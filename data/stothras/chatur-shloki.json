@@ -1,75 +1,225 @@
 {
   "title": "ಕಾಂತಸ್ತೆ(ಚತುಶ್ಲೋಕೀ)",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "chatur-shloki",
+    "title": "ಕಾಂತಸ್ತೆ(ಚತುಶ್ಲೋಕೀ)",
+    "category": "stothras",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಗಾಹೇ ಯಾಮುನಂ ತೀರ್ಥಂ ಸಾಧು ಬೃಂದಾವನೇ ಸ್ಥಿತಂ|",
         "ನಿರಸ್ತ ಜಿಹ್ಮಗ ಸ್ಪರ್ಷೇ ಯತ್ರ ಕೃಷ್ಣಃ ಕೃತಾಧರಃ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನಮೋನಮೋ ಯಾಮುನಾಯ ಯಾಮುನಾಯ ನಮೋನಮಃ|",
         "ನಮೋನಮೋ ಯಾಮುನಾಯ ಯಾಮುನಾಯ ನಮೋನಮಃ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕಾಂತಸ್ತೇ ಪುರುಷೋತ್ತಮಃ ಫಣಿಪತಿಃ ಶಯ್ಯಾಸನಂ ವಾಹನಂ",
         "ವೇದಾತ್ಮಾ ವಿಹಗೇಶ್ವರೋ ಯವನಿಕಾ ಮಾಯಾ ಜಗನ್ಮೋಹಿನೀ|"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಬ್ರಹ್ಮೇಶಾದಿ ಸುರವ್ರಜಃ ಸದಯಿತಃ ತ್ವದ್ದಾಸ ದಾಸೀಗಣಃ ",
         "ಶ್ರೀರಿತ್ಯೇವಚ ನಾಮ ತೇ ಭಗವತಿ ಬ್ರೂಮಃ ಕಥಂ ತ್ವಾಂವಯಂ ||1||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಯಸ್ಯಾಸ್ತೇ ಮಹಿಮಾನಮಾತ್ಮನ ಇವ ತ್ವದ್ವಲ್ಲಭೋಪಿ ಪ್ರಭುಃ",
         "ನಾಲಂ ಮಾತುಮಿಯತ್ತಯಾ ನಿರವಧಿಂ ನಿತ್ಯಾನುಕೂಲಂಸ್ವತಃ|",
         "ತಾಂತ್ವಾಂ ದಾಸಇತಿ ಪ್ರಪನ್ನ ಇತಿ ಚ ಸ್ತೋಷ್ಯಾಮ್ಯಹಂ ನಿರ್ಭಯಃ",
         "ಲೋಕೈಕೇಶ್ವರಿ ಲೋಕನಾಥ ದಯಿತೇ ದಾಂತೇ ದಯಾಂತೇವಿದನ್ ||2||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಈಷತ್ ತ್ವತ್ಕರುಣಾ ನಿರೀಕ್ಷಣ ಸುಧಾ ಸಂಧುಕ್ಷಣಾದ್ರಕ್ಷ್ಯತೇ",
         "ನಷ್ಟಂ ಪ್ರಾಕ್ತದಲಾಭತಃ ತ್ರಿಭುವನಂ ಸಂಪ್ರತ್ಯನಂತೋದಯಂ|",
         "ಶ್ರೇಯೋ ನಹ್ಯರವಿಂದ ಲೋಚನ ಮನಃ ಕಾಂತಾ ಪ್ರಸಾದಾದೃತೇ",
         "ಸಂಸೃತ್ಯಕ್ಷರ ವೈಷ್ಣವಾಧ್ವಸು ನೃಣಾಂ ಸಂಭಾವ್ಯತೇ ಕರ್ಹಿಚಿತ್ ||3||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         " ಶಾಂತಾನಂತ ಮಹಾವಿಭೂತಿ ಪರಮಂ ಯದ್ಬ್ರಹ್ಮ ರೂಪಂಹರೇಃ",
         "ಮೂರ್ತಂಬ್ರಹ್ಮ ತತೋಪಿ ತತ್ಪ್ರಿಯತರಂ ರೂಪಂ ಯದತ್ಯದ್ಭುತಂ|",
         "ಯಾನ್ಯನ್ಯಾನಿ ಯಥಾಸುಖಂ ವಿಹರತೋ ರೂಪಾಣಿ ಸರ್ವಾಣಿತಾನಿ",
         "ಆಹುಃ ಸ್ವೈರನುರೂಪ ರೂಪವಿಭವೈಃ ಗಾಢೋಪಗೂಢಾನಿ ತೇ ||4||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಆಕಾರ ತ್ರಯ ಸಂಪನ್ನಾಂ ಅರವಿಂದ ನಿವಾಸಿನೀಂ |",
         "ಅಶೇಷ ಜಗದೀಶಿತ್ರೀಂ ವಂದೇ ವರದ ವಲ್ಲಭಾಂ ||5||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಭಗವನ್ನಾರಾಯಣಾಭಿಮತಾನುರೂಪ ಸ್ವರೂಪ ರೂಪ",
         "ಗುಣವಿಭವೈಶ್ವರ್ಯ ಶೀಲಾದ್ಯನವದಿಕ ",
         "ಅತಿಶಯಾ ಸಂಖ್ಯೇಯ ಕಲ್ಯಾಣ ಗುಣಗಣಾಂ,",
@@ -77,41 +227,106 @@
         "ನಿತ್ಯಾನುಪಾಯಿನೀಂ ನಿರವದ್ಯಾಂ ದೇವದೇವ ದಿವ್ಯಮಹಿಷೀಂ,",
         "ಅಖಿಲ ಜಗನ್ಮಾತರಂ ಅಸ್ಮನ್ಮಾತರಂ",
         "ಅಶರಣ್ಯ ಶರಣ್ಯಾಂ ಅನನ್ಯ ಶರಣಃ ಶರಣಂ ಅಹಂ ಪ್ರಪದ್ಯೇ ||6||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಉಲ್ಲಾಸ ಪಲ್ಲವಿತ ಪಾಲಿತ ಸಪ್ತಲೊಕೀ",
         "ನಿರ್ವಾಹ ಕೋರಕಿತ ನೇಮ ಕಟಾಕ್ಷಲೀಲಾಂ |",
         "ಶ್ರೀರಂಗ ಹರ್ಮ್ಯತಲ ಮಙ್ಗಲ ದೀಪರೇಖಾಂ",
         "ಶ್ರೀರಂಗರಾಜ ಮಹಿಷೀಂ ಶ್ರಿಯಮಾಶ್ರಯಾಮಃ ||7||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸಮಸ್ತ ಜನನೀಂ ವಂದೇ ಚೈತನ್ಯ ಸ್ತನ್ಯ ದಾಯಿನೀಂ |",
         "ಶ್ರೇಯಸೀಂ ಶ್ರೀನಿವಾಸಸ್ಯ ಕರುಣಾಮಿವ ರೂಪಿಣೀಂ ||8||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕಲ್ಯಾಣಾನಾಂ ಅವಿಕಲ ನಿಧಿಃ ಕಾಪಿ ಕಾರುಣ್ಯ ಸೀಮಾ ",
         "ನಿತ್ಯಾಮೋದಾ ನಿಗಮ ವಚಸಾ ಮೌಳಿಮಂದಾರ ಮಾಲಾ |",
         "ಸಂಪತ್ ದಿವ್ಯಾ ಮಧುವಿಜಯಿನಃ ಸನ್ನಿಧತ್ತಾಮ್ ಸದಾಮೇ",
         "ಸೈಷಾದೇವೀ ಸಕಲಭುವನಃ ಪ್ರಾರ್ಥನಾ ಕಾಮಧೇನುಃ ||9||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಉಪಚಿತ ಗುರುಭಕ್ತೇರುತ್ಥಿತಂ ವೇಂಕಟೇಶಾತ್",
         "ಕಲಿಕಲುಷ ನಿವೃತ್ಯೈ ಕಲ್ಪಮಾನಂ ಪ್ರಜಾನಾಂ|",
         "ಸರಸಿಜ ನಿಲಯಾಯಾಃ ಸ್ತೋತ್ರಮೇತತ್ ಪಠಂತಃ",
         "ಸಕಲ ಕುಶಲ ಸೀಮಾಃ ಸಾರ್ವಭೌಮಾ ಭವಂತಿ ||10||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
   ]
 }

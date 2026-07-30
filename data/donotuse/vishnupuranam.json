@@ -1,26 +1,105 @@
 {
   "title": "ವಿಷ್ಣುಪುರಾಣಂ",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "vishnupuranam",
+    "title": "ವಿಷ್ಣುಪುರಾಣಂ",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಏಷ ನಾರಾಯಣ ಶ್ರೀಮಾನ್ ಕ್ಷೀರಾರ್ಣವ ನಿಕೇತನ: ।",
         "ನಾಗ ಪರ್ಯಂಕಮುತ್ಸಜ್ಯ ಹ್ಯಾಗತೋ ಮಧುರಾ ಪುರೀಂ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವೈಕುಂಠೇತು ಪರೇ ಲೋಕೇ ಶ್ರಿಯಾ ಸಾರ್ಥಂ ಜಗತ್ಪತಿಃ ।",
         "ಆಸ್ಥೇ ವಿಷ್ಣುರಚಿಂತ್ಯಾತ್ಮಾ ಭಕ್ತೈರ್ಭಾಗವತೈಸ್ಸಹ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಇತಿ ವಿವಿಧಮಜಸ್ಯ ಯಸ್ಯ ರೂಪಂ ಪ್ರಕೃತಿಪರಾತ್ಮಮಯಂ ಸನಾತನಸ್ಯ ।",
         "ಸ ದಿಶತು ಭಗವಾನಶೇಷಪುಂಸಾಂ ಹರಿರಪಜನ್ಮಜರಾದಿಕಾಂ ಸಮೃದ್ಧಿಂ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
+  ]
+}

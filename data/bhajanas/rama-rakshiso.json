@@ -1,152 +1,210 @@
 {
   "title": "ರಾಮ ರಕ್ಷಿಸೋ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [
+      "en"
+    ],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "rama-rakshiso",
+    "title": "ರಾಮ ರಕ್ಷಿಸೋ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ರಾಮ ರಕ್ಷಿಸೋ ಪ್ರೇಮದಿಂದಲಿ ಕಾಮಿತಾರ್ಥ ಫಲವನಿತ್ತು ಭೂಮಿಜಾ ಪತೆ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಅಹಹ ಏನಿದೋ ಆಶ್ಚರ್ಯ ವಾದುದೋ ರಾಮಚಂದ್ರ ನಿನ್ನ ದಯವು ಬಾರದ್ಯಾವುದೋ",
-        "(ರಾಮ)"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಬೇಡ ಬೇಡವೋ ಬೇಟೆಯಾಟವೋ ಕಾಡ ತಿರುಗಿ ತಿರುಗಿ ಮೈ ಬಾಡಿತಲ್ಲವೋ",
-        "(ರಾಮ)"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಚರಣನಲ್ಲವೆ ನೀ ಕರುಣಿ ಯಲ್ಲವೇ ಅರುಣ ಕಿರಣ ಚರಣ ನೀ ರಮಣ ನಲ್ಲವೇ",
-        "(ರಾಮ) "
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಮೌನಿ ಮಾನಸ ಕಾರುಣ್ಯಾಕರ ರಾಮಚಂದ್ರ ರಾಘವೇಂದ್ರ ಜಾನಕೀ ವರ",
-        "(ರಾಮ)"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ದಶರಥ ಸುತ ದೇವ ದೇವನೇ ಕುಶಿಕಯಜ್ಞ ರಕ್ಷಿಸೋ ನೀ ಸಲಹು ಎನ್ನನು",
-        "(ರಾಮ)"
-      ]
-    }
-  ],
-  "translations": {
-    "kn": {
-      "title": "ರಾಮ ರಕ್ಷಿಸೋ",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSerif"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
-            "ರಾಮ ರಕ್ಷಿಸೋ ಪ್ರೇಮದಿಂದಲಿ ಕಾಮಿತಾರ್ಥ ಫಲವನಿತ್ತು ಭೂಮಿಜಾ ಪತೆ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಅಹಹ ಏನಿದೋ ಆಶ್ಚರ್ಯ ವಾದುದೋ ರಾಮಚಂದ್ರ ನಿನ್ನ ದಯವು ಬಾರದ್ಯಾವುದೋ",
-            "(ರಾಮ)"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಬೇಡ ಬೇಡವೋ ಬೇಟೆಯಾಟವೋ ಕಾಡ ತಿರುಗಿ ತಿರುಗಿ ಮೈ ಬಾಡಿತಲ್ಲವೋ",
-            "(ರಾಮ)"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಚರಣನಲ್ಲವೆ ನೀ ಕರುಣಿ ಯಲ್ಲವೇ ಅರುಣ ಕಿರಣ ಚರಣ ನೀ ರಮಣ ನಲ್ಲವೇ",
-            "(ರಾಮ) "
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಮೌನಿ ಮಾನಸ ಕಾರುಣ್ಯಾಕರ ರಾಮಚಂದ್ರ ರಾಘವೇಂದ್ರ ಜಾನಕೀ ವರ",
-            "(ರಾಮ)"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ದಶರಥ ಸುತ ದೇವ ದೇವನೇ ಕುಶಿಕಯಜ್ಞ ರಕ್ಷಿಸೋ ನೀ ಸಲಹು ಎನ್ನನು",
-            "(ರಾಮ)"
-          ]
-        }
-      ]
-    },
-    "en": {
-      "title": "Rama Rakshiso",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSans"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Rama rakshiso premadali kamitartha phalavannittu bhoomija pathe"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅಹಹ ಏನಿದೋ ಆಶ್ಚರ್ಯ ವಾದುದೋ ರಾಮಚಂದ್ರ ನಿನ್ನ ದಯವು ಬಾರದ್ಯಾವುದೋ",
+        "(ರಾಮ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Ahaha enido aashcharya vaadudo Ramachandra ninna dayavu bhaaradyavudo",
             "(Rama)"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಬೇಡ ಬೇಡವೋ ಬೇಟೆಯಾಟವೋ ಕಾಡ ತಿರುಗಿ ತಿರುಗಿ ಮೈ ಬಾಡಿತಲ್ಲವೋ",
+        "(ರಾಮ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Beda bedavo beteyaataavo kaada tirugi tirugi mai baaditallavo",
             "(Rama)"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಚರಣನಲ್ಲವೆ ನೀ ಕರುಣಿ ಯಲ್ಲವೇ ಅರುಣ ಕಿರಣ ಚರಣ ನೀ ರಮಣ ನಲ್ಲವೇ",
+        "(ರಾಮ) "
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Charananalle nee karuni yallave aruna kirana charana nee ramana nallave",
             "(Rama)"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಮೌನಿ ಮಾನಸ ಕಾರುಣ್ಯಾಕರ ರಾಮಚಂದ್ರ ರಾಘವೇಂದ್ರ ಜಾನಕೀ ವರ",
+        "(ರಾಮ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Mauni maanasa kaarunyakara Ramachandra raghavendr Janaki vara",
             "(Rama)"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ದಶರಥ ಸುತ ದೇವ ದೇವನೇ ಕುಶಿಕಯಜ್ಞ ರಕ್ಷಿಸೋ ನೀ ಸಲಹು ಎನ್ನನು",
+        "(ರಾಮ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Dasharatha suta deva devane Kushikayajna rakshiso nee salahu ennanu",
             "(Rama)"
           ]
         }
-      ]
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-  }
+  ]
 }

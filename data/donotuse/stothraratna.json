@@ -1,26 +1,105 @@
 {
   "title": "ಸ್ತೊತ್ರರತ್ನ",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "stothraratna",
+    "title": "ಸ್ತೊತ್ರರತ್ನ",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕದಾ ಪುನ: ಶಂಖ ರಥಾಂಗ ಕಲ್ಪಕ ಧ್ವಜಾರವಿಂದಾಂಕುಶ ವಜ್ರ ಲಾಂಛನಂ।",
         "ತ್ರಿವಿಕ್ರಮ ತ್ವತ್ ಚರಣಾಂಬುಜ ದ್ವಯಂ ಮದೀಯ ಮೂರ್ಧಾನಂ ಅಲಂಕರಿಷ್ಯತಿ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಆಕೃತ್ರಿಮತ್ವಚ್ಚರಣಾರವಿಂದ ಪ್ರೇಮ ಪ್ರಕರ್ಷಾವಧಿಂ ಆತ್ಮವಂತಂ",
         "ಪಿತಾಮಹಂ ನಾಥಮುನಿಂ ವಿಲೋಕ್ಯ ಪ್ರಸೀದ ಮದ್ವೃತ್ತಮ ಚಿಂತಯಿತ್ವಾ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನ ಧರ್ಮ ನಿಷ್ಟೋಽಸ್ಮಿ ನ ಚಾತ್ಮವೇದೀ, ನ ಭಕ್ತಿಮಾನ್ ತ್ವಚ್ಚರಣಾರವಿಂದೇ",
         "ಅಕಿಂಚನೋಽನ್ಯಗತಿ: ಶರಣ್ಯ,  ತ್ವತ್ಪಾದಮೂಲಂ ಶರಣಂ ಪ್ರಪದ್ಯೆ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
+  ]
+}

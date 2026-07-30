@@ -1,113 +1,156 @@
 {
   "title": "ಶ್ರೀ ರಾಮ ಮಂಗಳ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [
+      "en"
+    ],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "sri-rama-mangala",
+    "title": "ಶ್ರೀ ರಾಮ ಮಂಗಳ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಮಂಗಳಂ ಜಯ ಮಂಗಳಂ ಶುಭ ಮಂಗಳಂ ಶ್ರೀ ರಾಮಗೆ ಸಂಗ ರಹಿತ ವಿಹಂಗ ಪಾಲಗೆ ಸಂಗ ರಾಂಗನ ಭೀಮಗೆ",
         "||ಮಂಗಳ...||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಭಾನು ಕುಲದಲಿ ಜನಿಸಿದವರಿಗೆ ಭಕ್ತಜನ ಪರಿಪಾಲಗೆ ಲೀಲೆಯಿಂದಲಿ ವಾಲಿನಿಗ್ರಹ ಮಾಡಿದಾ ಭೂಪಾಲಗೆ",
-        "||ಮಂಗಳ...||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಚಂಡ ರಕ್ಷಸ ಸಮತೆಯಿಂದಲಿ ಖಂಡಿಸಿದವ ಶೂರಗೆ ಅಂಡಖಂಡ ಬ್ರಹ್ಮಾಂಡ ನಾಯಕ ಆದಿಕೋದಂಡ ರಾಮಗೆ",
-        "||ಮಂಗಳ...||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಭೂಮಿಯೋಳು ಮೆರೆಯುತ ಅದಾಕೆರೆಯ ಪುರದೊಳು ಸ್ಥಿರದಿ ನೆಲೆಸಿಹ ರಾಮದಾಸಗೆ ವರದ ವೇಣುಗೋಪಾಲಗೆ",
-        "||ಮಂಗಳ...||"
-      ]
-    }
-  ],
-  "translations": {
-    "kn": {
-      "title": "ಶ್ರೀ ರಾಮ ಮಂಗಳ",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSerif"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಮಂಗಳಂ ಜಯ ಮಂಗಳಂ ಶುಭ ಮಂಗಳಂ ಶ್ರೀ ರಾಮಗೆ ಸಂಗ ರಹಿತ ವಿಹಂಗ ಪಾಲಗೆ ಸಂಗ ರಾಂಗನ ಭೀಮಗೆ",
-            "||ಮಂಗಳ...||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಭಾನು ಕುಲದಲಿ ಜನಿಸಿದವರಿಗೆ ಭಕ್ತಜನ ಪರಿಪಾಲಗೆ ಲೀಲೆಯಿಂದಲಿ ವಾಲಿನಿಗ್ರಹ ಮಾಡಿದಾ ಭೂಪಾಲಗೆ",
-            "||ಮಂಗಳ...||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಚಂಡ ರಕ್ಷಸ ಸಮತೆಯಿಂದಲಿ ಖಂಡಿಸಿದವ ಶೂರಗೆ ಅಂಡಖಂಡ ಬ್ರಹ್ಮಾಂಡ ನಾಯಕ ಆದಿಕೋದಂಡ ರಾಮಗೆ",
-            "||ಮಂಗಳ...||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಭೂಮಿಯೋಳು ಮೆರೆಯುತ ಅದಾಕೆರೆಯ ಪುರದೊಳು ಸ್ಥಿರದಿ ನೆಲೆಸಿಹ ರಾಮದಾಸಗೆ ವರದ ವೇಣುಗೋಪಾಲಗೆ",
-            "||ಮಂಗಳ...||"
-          ]
-        }
-      ]
-    },
-    "en": {
-      "title": "Shri Rama Mangala",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSans"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Mangalam Jaya Mangalam Shubha Mangalam Shri Ramage Sanga Rahita Vihanga Paalage Sanga Rangana Bheemage",
             "||Mangala...||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಭಾನು ಕುಲದಲಿ ಜನಿಸಿದವರಿಗೆ ಭಕ್ತಜನ ಪರಿಪಾಲಗೆ ಲೀಲೆಯಿಂದಲಿ ವಾಲಿನಿಗ್ರಹ ಮಾಡಿದಾ ಭೂಪಾಲಗೆ",
+        "||ಮಂಗಳ...||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Bhaanu Kuladali Janisidavarige Bhaktajana Paripaalage Leelayindali Vaalinigraha Maadida Bopaalage",
             "||Mangala...||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಚಂಡ ರಕ್ಷಸ ಸಮತೆಯಿಂದಲಿ ಖಂಡಿಸಿದವ ಶೂರಗೆ ಅಂಡಖಂಡ ಬ್ರಹ್ಮಾಂಡ ನಾಯಕ ಆದಿಕೋದಂಡ ರಾಮಗೆ",
+        "||ಮಂಗಳ...||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Chanda Rakshasa Samateyindali Khandisidava Shoorage Andakhaṇḍa Brahmaanda Naayaka Aadi Kodanda Ramage",
             "||Mangala...||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಭೂಮಿಯೋಳು ಮೆರೆಯುತ ಅದಾಕೆರೆಯ ಪುರದೊಳು ಸ್ಥಿರದಿ ನೆಲೆಸಿಹ ರಾಮದಾಸಗೆ ವರದ ವೇಣುಗೋಪಾಲಗೆ",
+        "||ಮಂಗಳ...||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Bhoomiyolu Mereyuta Adaakereya Puradolu Sthiradi Nelesiha Ramadaasage Varada Venugopaalage",
             "||Mangala...||"
           ]
         }
-      ]
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-  }
+  ]
 }

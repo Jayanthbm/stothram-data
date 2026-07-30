@@ -1,152 +1,196 @@
 {
   "title": "ಶ್ರೀನಿವಾಸ ನೀನೇ ಪಾಲಿಸೋ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [
+      "en"
+    ],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "sreenivasa-neene-paliso",
+    "title": "ಶ್ರೀನಿವಾಸ ನೀನೇ ಪಾಲಿಸೋ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶ್ರೀನಿವಾಸ ನೀನೇ ಪಾಲಿಸೋ ಶ್ರಿತಜನ ಪಾಲ",
         "ಗಾನಲೋಲ ಶ್ರೀ ಮುಕುಂದನೇ ||ಪ||"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Srinivasa Neene Paaliso Shritajana Paala",
+            "Gaanalola Shri Mukundane ||pa||"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಧ್ಯಾನಮಾಳ್ಪ ಸುಜನಾರನ್ನು ಮಾನದಿಂ ಪರಿಪಾಲಿಸಯ್ಯ",
         "ವೇಣುಗೋಪಾಲ ವಿಠಲ ವೇದವೇದ್ಯ ನಿತ್ಯಾನಂದ ||ಅಪ||"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Dhyaanamaalpa Sujanarannu Maanadim Paalisayya",
+            "Venugopala Vitthala Vedavedya Nityaananda ||apa||"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಎಷ್ಟುದಿವಸ ಕಷ್ಟಪಡುವುದೋ ಯಶೋದೆ ಕಂದ",
         "ದೃಷ್ಟಿಯಿಂದ ನೋಡಬಾರದೆ",
         "ಮುಟ್ಟಿ ನಿನ್ನ ಭಜಿಸಲಾರೆ ಕೆಟ್ಟ ನರಜನ್ಮದವ",
         "ದುಷ್ಟ ಕಾರ್ಯವ ಮಾಡಿದಾಗ್ಯು ಇಷ್ಟನಾಗಿ ಕೈಯಪಿಡಿದು ||1||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಎಂದಿಗೆ ನಿನ್ನ ಪಾದಾವ ಪೊಂದುವ ಸುಖ",
-        "ಎಂದಿಗೆ ಲಭ್ಯವೊ ಮಾಧವ",
-        "ಅಂಧಕಾರಣ್ಯದಲ್ಲಿ ನಿಂದು ತಳತಳಿಸುವಂತ",
-        "ಅಂದದಿಂ ಭವಾಬ್ಬಿಯೊಳು ನಿಂದು ನೊಂದೆನೊ ಮುಕುಂದ||2||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಅನುದಿನ ಅನೇಕ ರೋಗಗಳ ಅನುಭವಿಸಿಬಂದೆ",
-        "ಘನ ಮಹಿಮ ನೀನೆ ಕೇಳಯ್ಯ",
-        "ತನುವಿನಲ್ಲಿ ಬಲವು ಇಲ್ಲ ನೆನೆದ ಮಾತ್ರಕ್ಕೆ ಸಲಹೋ ದೇವ",
-        "ಹನುಮದೀಶ ಪುರಂದರ ವಿಠಲಯ್ಯ ನೀನೇ ಒಲಿದು ||3||"
-      ]
-    }
-  ],
-  "translations": {
-    "kn": {
-      "title": "ಶ್ರೀನಿವಾಸ ನೀನೇ ಪಾಲಿಸೋ",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSerif"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಶ್ರೀನಿವಾಸ ನೀನೇ ಪಾಲಿಸೋ ಶ್ರಿತಜನ ಪಾಲ",
-            "ಗಾನಲೋಲ ಶ್ರೀ ಮುಕುಂದನೇ ||ಪ||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಧ್ಯಾನಮಾಳ್ಪ ಸುಜನಾರನ್ನು ಮಾನದಿಂ ಪಾಲಿಸಯ್ಯ",
-            "ವೇಣುಗೋಪಾಲ ವಿಠಲ ವೇದವೇದ್ಯ ನಿತ್ಯಾನಂದ ||ಅಪ||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಎಷ್ಟುದಿವಸ ಕಷ್ಟಪಡುವುದೋ ಯಶೋದೆ ಕಂದ",
-            "ದೃಷ್ಟಿಯಿಂದ ನೋಡಬಾರದೆ",
-            "ಮುಟ್ಟಿ ನಿನ್ನ ಭಜಿಸಲಾರೆ ಕೆಟ್ಟ ನರಜನ್ಮದವ",
-            "ದುಷ್ಟ ಕಾರ್ಯವ ಮಾಡಿದಾಗ್ಯು ಇಷ್ಟನಾಗಿ ಕೈಯಪಿಡಿದು ||1||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಎಂದಿಗೆ ನಿನ್ನ ಪಾದಾವ ಪೊಂದುವ ಸುಖ",
-            "ಎಂದಿಗೆ ಲಭ್ಯವೊ ಮಾಧವ",
-            "ಅಂಧಕಾರಣ್ಯದಲ್ಲಿ ನಿಂದು ತಳತಳಿಸುವಂತ",
-            "ಅಂದದಿಂ ಭವಾಬ್ಬಿಯೊಳು ನಿಂದು ನೊಂದೆನೊ ಮುಕುಂದ||2||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಅನುದಿನ ಅನೇಕ ರೋಗಗಳ ಅನುಭವಿಸಿಬಂದೆ",
-            "ಘನ ಮಹಿಮ ನೀನೆ ಕೇಳಯ್ಯ",
-            "ತನುವಿನಲ್ಲಿ ಬಲವು ಇಲ್ಲ ನೆನೆದ ಮಾತ್ರಕ್ಕೆ ಸಲಹೋ ದೇವ",
-            "ಹನುಮದೀಶ ಪುರಂದರ ವಿಠಲಯ್ಯ ನೀನೇ ಒಲಿದು ||3||"
-          ]
-        }
-      ]
-    },
-    "en": {
-      "title": "Srinivasa Neene Paaliso",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSans"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
-            "Srinivasa Neene Paaliso Shritajana Paala",
-            "Gaanalola Shri Mukundane ||pa||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "Dhyaanamaalpa Sujanarannu Maanadim Paalisayya",
-            "Venugopala Vitthala Vedavedya Nityaananda ||apa||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "EshTu divasa kashtapaDuvudo Yashode kanda",
             "Drushtiyanu nodabaarade",
             "Mutti ninna bhajisalaare kettu narajanmadava",
             "Dushta kaaryav maadidaagyu Ishtanaagi kaiyapidiidu ||1||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಎಂದಿಗೆ ನಿನ್ನ ಪಾದಾವ ಪೊಂದುವ ಸುಖ",
+        "ಎಂದಿಗೆ ಲಭ್ಯವೊ ಮಾಧವ",
+        "ಅಂಧಕಾರಣ್ಯದಲ್ಲಿ ನಿಂದು ತಳತಳಿಸುವಂತ",
+        "ಅಂದದಿಂ ಭವಾಬ್ಬಿಯೊಳು ನಿಂದು ನೊಂದೆನೊ ಮುಕುಂದ||2||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Endige ninna paadaava ponduva sukha",
             "Endige labhyavo Maadhava",
             "Andhakaaranyadalli nindu tataTalisuvanta",
             "Andadim bhavaabbayoulu nindu nondenou Mukunda ||2||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅನುದಿನ ಅನೇಕ ರೋಗಗಳ ಅನುಭವಿಸಿಬಂದೆ",
+        "ಘನ ಮಹಿಮ ನೀನೆ ಕೇಳಯ್ಯ",
+        "ತನುವಿನಲ್ಲಿ ಬಲವು ಇಲ್ಲ ನೆನೆದ ಮಾತ್ರಕ್ಕೆ ಸಲಹೋ ದೇವ",
+        "ಹನುಮದೀಶ ಪುರಂದರ ವಿಠಲಯ್ಯ ನೀನೇ ಒಲಿದು ||3||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Anudina aneka rogagala anubhavisibande",
             "Ghana mahima neene kelalya",
             "Tanuvinalli balavu illa nenenda maatrakke salahodeva",
             "Hanumadeesha purandara Vitthala neene olidu ||3||"
           ]
         }
-      ]
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-  }
+  ]
 }

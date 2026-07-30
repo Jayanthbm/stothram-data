@@ -1,173 +1,238 @@
 {
   "title": "ಹಿಗ್ಗುವೆ ಯಾಕೋ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [
+      "en"
+    ],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "higguve-yaako",
+    "title": "ಹಿಗ್ಗುವೆ ಯಾಕೋ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಹಿಗ್ಗುವೆ ಯಾಕೋ ಈ ದೇಹಕ್ಕೆ ಹಿಗ್ಗುವೇ ಯಾಕೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಹಿಗ್ಗುವ ತಗ್ಗುವ ಮುಗ್ಗುವ ಮುಳುಗುವ ಅಗ್ನಿಯೊಳಗೆ ಧಗ್ಧವಾಗುವ ದೇಹಕ್ಕೆ",
-        "(ಹಿಗ್ಗುವೆ)"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಸತಿಪುರಷರು ಕೂಡಿ ರತೀ ಕ್ರೀಡೆಗಳನಾಡಿ ಮಥನಾದ ಇಂದ್ರಿಯದ ಪೃಥುವೀನ ದೇಹಕ್ಕೆ",
-        "(ಹಿಗ್ಗುವೆ)"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಆಗಾದ ಭೋಗಾದ ಆಗುಮಾಡುತಲಿರ್ಪ ರೋಗ ಬಂದರೆ ತಾನ್ ಬಿದ್ ಹೋಗುವ ದೇಹಕ್ಕೆ",
-        "(ಹಿಗ್ಗುವೆ)"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಪರರ ಸೇವೆಯ ಮಾಡಿ ನರಕ ಭಾಜನನಾಗಿ ಉರುಳೂ ದೂರುಳುತಾದಿಂ ಹೊರಳುವ ದೇಹಕ್ಕೆ",
-        "(ಹಿಗ್ಗುವೆ)"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಸೊರುವದೊಂಬತ್ತು ದ್ವಾರದಿಂದಲಿ ಮಲ ನೀರಿಲ್ಲದಿದ್ದರೆ ನಾರುವ ದೇಹಕ್ಕೆ",
-        "(ಹಿಗ್ಗುವೆ)"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಪುರಂದರ ವಿಠಲನ ಚರಣಕಮಲದಲ್ಲಿ ಎರಗಾದೆ ಇರುವಂತ ಗರುವಿನ ದೇಹಕ್ಕೆ",
-        "(ಹಿಗ್ಗುವೆ)"
-      ]
-    }
-  ],
-  "translations": {
-    "kn": {
-      "title": "ಹಿಗ್ಗುವೆ ಯಾಕೋ",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSerif"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಹಿಗ್ಗುವೆ ಯಾಕೋ ಈ ದೇಹಕ್ಕೆ ಹಿಗ್ಗುವೇ ಯಾಕೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಹಿಗ್ಗುವ ತಗ್ಗುವ ಮುಗ್ಗುವ ಮುಳುಗುವ ಅಗ್ನಿಯೊಳಗೆ ಧಗ್ಧವಾಗುವ ದೇಹಕ್ಕೆ",
-            "(ಹಿಗ್ಗುವೆ)"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಸತಿಪುರಷರು ಕೂಡಿ ರತೀ ಕ್ರೀಡೆಗಳನಾಡಿ ಮಥನಾದ ಇಂದ್ರಿಯದ ಪೃಥುವೀನ ದೇಹಕ್ಕೆ",
-            "(ಹಿಗ್ಗುವೆ)"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಆಗಾದ ಭೋಗಾದ ಆಗುಮಾಡುತಲಿರ್ಪ ರೋಗ ಬಂದರೆ ತಾನ್ ಬಿದ್ ಹೋಗುವ ದೇಹಕ್ಕೆ",
-            "(ಹಿಗ್ಗುವೆ)"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಪರರ ಸೇವೆಯ ಮಾಡಿ ನರಕ ಭಾಜನನಾಗಿ ಉರುಳೂ ದೂರುಳುತಾದಿಂ ಹೊರಳುವ ದೇಹಕ್ಕೆ",
-            "(ಹಿಗ್ಗುವೆ)"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಸೊರುವದೊಂಬತ್ತು ದ್ವಾರದಿಂದಲಿ ಮಲ ನೀರಿಲ್ಲದಿದ್ದರೆ ನಾರುವ ದೇಹಕ್ಕೆ",
-            "(ಹಿಗ್ಗುವೆ)"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಪುರಂದರ ವಿಠಲನ ಚರಣಕಮಲದಲ್ಲಿ ಎರಗಾದೆ ಇರುವಂತ ಗರುವಿನ ದೇಹಕ್ಕೆ",
-            "(ಹಿಗ್ಗುವೆ)"
-          ]
-        }
-      ]
-    },
-    "en": {
-      "title": "Higguve Yaako",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSans"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Higguve Yaako Ee Dehakke Higguve Yaako"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಹಿಗ್ಗುವ ತಗ್ಗುವ ಮುಗ್ಗುವ ಮುಳುಗುವ ಅಗ್ನಿಯೊಳಗೆ ಧಗ್ಧವಾಗುವ ದೇಹಕ್ಕೆ",
+        "(ಹಿಗ್ಗುವೆ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Higguva Tagguva Mugguva Muluguva Agniyolage Dhagdhavaaguva Dehakke",
             "(Higguve)"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸತಿಪುರಷರು ಕೂಡಿ ರತೀ ಕ್ರೀಡೆಗಳನಾಡಿ ಮಥನಾದ ಇಂದ್ರಿಯದ ಪೃಥುವೀನ ದೇಹಕ್ಕೆ",
+        "(ಹಿಗ್ಗುವೆ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Satipurusharu Koodi Rati Kreedegalanaadi Mathanaada Indriyadha Pruthuveena Dehakke",
             "(Higguve)"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಆಗಾದ ಭೋಗಾದ ಆಗುಮಾಡುತಲಿರ್ಪ ರೋಗ ಬಂದರೆ ತಾನ್ ಬಿದ್ ಹೋಗುವ ದೇಹಕ್ಕೆ",
+        "(ಹಿಗ್ಗುವೆ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Aagaada Bhogaada Aagumaadutalirpa Roga Bandare Taan Bidu Hoguvadehake",
             "(Higguve)"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪರರ ಸೇವೆಯ ಮಾಡಿ ನರಕ ಭಾಜನನಾಗಿ ಉರುಳೂ ದೂರುಳುತಾದಿಂ ಹೊರಳುವ ದೇಹಕ್ಕೆ",
+        "(ಹಿಗ್ಗುವೆ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Parara Seveyamaadi Naraka Bhaajananaagi Urulu Doorulutaadin Horaluvadehake",
             "(Higguve)"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸೊರುವದೊಂಬತ್ತು ದ್ವಾರದಿಂದಲಿ ಮಲ ನೀರಿಲ್ಲದಿದ್ದರೆ ನಾರುವ ದೇಹಕ್ಕೆ",
+        "(ಹಿಗ್ಗುವೆ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Soruvado Mbattu Dvaaradindali Mala Neerilladiddare Naaruva Dehakke",
             "(Higguve)"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪುರಂದರ ವಿಠಲನ ಚರಣಕಮಲದಲ್ಲಿ ಎರಗಾದೆ ಇರುವಂತ ಗರುವಿನ ದೇಹಕ್ಕೆ",
+        "(ಹಿಗ್ಗುವೆ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Purandara Vittalana Charanakamaladalli Eragaade Iruvanta Garuvina Dehakke",
             "(Higguve)"
           ]
         }
-      ]
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-  }
+  ]
 }

@@ -3,7 +3,7 @@
     {
       "id": 1,
       "title": "Stothras",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/stothras-data.json",
+      "dataUrl": "/stothras-data",
       "icon": "database",
       "icon_new": "book-open-page-variant-outline",
       "darkBackground": "#878683",
@@ -12,7 +12,7 @@
     {
       "id": 2,
       "title": "Bhajanas",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/bhajanas-data.json",
+      "dataUrl": "/bhajanas-data",
       "icon": "profile",
       "icon_new": "book-music-outline",
       "darkBackground": "#878683",
@@ -21,7 +21,7 @@
     {
       "id": 3,
       "title": "Shattumorai",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/shattumorai-data.json",
+      "dataUrl": "/shattumorai-data",
       "icon": "database",
       "icon_new": "stack-exchange",
       "darkBackground": "#878683",
@@ -30,7 +30,7 @@
     {
       "id": 4,
       "title": "MantraPuspam",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/mantrapushpam-data.json",
+      "dataUrl": "/mantrapushpam-data",
       "icon": "database",
       "icon_new": "script-text-outline",
       "darkBackground": "#878683",
@@ -39,7 +39,7 @@
     {
       "id": 5,
       "title": "Ashirvada",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/ashirvadasambhavana-data.json",
+      "dataUrl": "/ashirvadasambhavana-data",
       "icon": "database",
       "icon_new": "hands-pray",
       "darkBackground": "#878683",
@@ -48,7 +48,7 @@
     {
       "id": 6,
       "title": "Prabandham",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/prabandham-data.json",
+      "dataUrl": "/prabandham-data",
       "icon": "database",
       "icon_new": "book-multiple-outline",
       "darkBackground": "#878683",

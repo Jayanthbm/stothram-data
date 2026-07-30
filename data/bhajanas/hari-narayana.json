@@ -1,128 +1,180 @@
 {
   "title": "ಹರಿನಾರಾಯಣ ದುರಿತ ನಿವಾರಣ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [
+      "en"
+    ],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "hari-narayana",
+    "title": "ಹರಿನಾರಾಯಣ ದುರಿತ ನಿವಾರಣ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಹರಿನಾರಾಯಣ ದುರಿತ ನಿವಾರಣ, ದುರಿತ ನಿವಾರಣ ಹರಿನಾರಾಯಣ ಎನು ಮನವೆ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ನಾರಾಯಣ ಎಂಬೋ ನಾಮದ ಬೀಜವ ನಾರದ ಬಿತ್ತಿದ ಧರೆಯೊಳಗೆ",
-        "(ಹರಿನಾರಾಯಣ)"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ತರಳ ದ್ರುವಾನಿಂದ ಅಂಕುರಿಸಿತು ಅದು ವರ ಪ್ರಹ್ಲಾದರಿಂದ ಮೊರೆಯಾಯ್ತು ಧರಣಿಜ ಋಕುಮಾಂಗನನಿಂದ ಚಿಗುರಿತು ಕುರುಪಿತ ಮಹಾನಿಂದ ವೃಕ್ಷವಾಯಿತು"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ವಿಜಯನ ಸತಿಯಿಂದ ಫಲವಾಯ್ತು ಅದು ಗಜೆಂದ್ರನಿಂದ ಧೋರ್ ಹಣ್ಣಾಯ್ತು ವರಶುಕ ಮುನಿಯಿಂದ ಫಲಪಕ್ವವಾಯಿತ ಅಜಮಿಳ ತಾನುಂಡ ರಸಸವಿದ",
-        "(ಹರಿನಾರಾಯಣ)"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಕಾಮಿತ ಫಲವೆಂಬೋ ನಾಮ ವೊಂದಿರಲಾಗಿ ನೇಮ ಹೋಮ ಜಪ ತಪಗಳೇಕೆ ಸ್ವಾಮಿ ಶ್ರೀ ಪುರಂದರ ವಿಠ್ಠಲನ ನಾಮವ ನೇಮದಿಂದಲಿ ಭಜಿಸೇಲೋ ಮನವೇ",
-        "(ಹರಿನಾರಾಯಣ)"
-      ]
-    }
-  ],
-  "translations": {
-    "kn": {
-      "title": "ಹರಿನಾರಾಯಣ ದುರಿತ ನಿವಾರಣ",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSerif"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಹರಿನಾರಾಯಣ ದುರಿತ ನಿವಾರಣ, ದುರಿತ ನಿವಾರಣ ಹರಿನಾರಾಯಣ ಎನು ಮನವೆ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ನಾರಾಯಣ ಎಂಬೋ ನಾಮದ ಬೀಜವ ನಾರದ ಬಿತ್ತಿದ ಧರೆಯೊಳಗೆ",
-            "(ಹರಿನಾರಾಯಣ)"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ತರಳ ದ್ರುವಾನಿಂದ ಅಂಕುರಿಸಿತು ಅದು ವರ ಪ್ರಹ್ಲಾದರಿಂದ ಮೊರೆಯಾಯ್ತು ಧರಣಿಜ ಋಕುಮಾಂಗನನಿಂದ ಚಿಗುರಿತು ಕುರುಪಿತ ಮಹಾನಿಂದ ವೃಕ್ಷವಾಯಿತು"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ವಿಜಯನ ಸತಿಯಿಂದ ಫಲವಾಯ್ತು ಅದು ಗಜೆಂದ್ರನಿಂದ ಧೋರ್ ಹಣ್ಣಾಯ್ತು ವರಶುಕ ಮುನಿಯಿಂದ ಫಲಪಕ್ವವಾಯಿತ ಅಜಮಿಳ ತಾನುಂಡ ರಸಸವಿದ",
-            "(ಹರಿನಾರಾಯಣ)"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಕಾಮಿತ ಫಲವೆಂಬೋ ನಾಮ ವೊಂದಿರಲಾಗಿ ನೇಮ ಹೋಮ ಜಪ ತಪಗಳೇಕೆ ಸ್ವಾಮಿ ಶ್ರೀ ಪುರಂದರ ವಿಠ್ಠಲನ ನಾಮವ ನೇಮದಿಂದಲಿ ಭಜಿಸೇಲೋ ಮನವೇ",
-            "(ಹರಿನಾರಾಯಣ)"
-          ]
-        }
-      ]
-    },
-    "en": {
-      "title": "Harinarayana Durita Nivaarana",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSans"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Harinarayana Durita Nivaarana, Durita Nivaarana Harinarayana Enu Manave"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ನಾರಾಯಣ ಎಂಬೋ ನಾಮದ ಬೀಜವ ನಾರದ ಬಿತ್ತಿದ ಧರೆಯೊಳಗೆ",
+        "(ಹರಿನಾರಾಯಣ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Narayana Embaama Naamada Beejava Narada Bittida Dhareyolage",
             "(Harinarayana)"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ತರಳ ದ್ರುವಾನಿಂದ ಅಂಕುರಿಸಿತು ಅದು ವರ ಪ್ರಹ್ಲಾದರಿಂದ ಮೊರೆಯಾಯ್ತು ಧರಣಿಜ ಋಕುಮಾಂಗನನಿಂದ ಚಿಗುರಿತು ಕುರುಪಿತ ಮಹಾನಿಂದ ವೃಕ್ಷವಾಯಿತು"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Tarala druvaaniNda ankurisitu adu vara prahlaadarinda moreyaayitu dharaNij Rukumaangananinda chiguritu kurupita mahaaninda vrikshavaayitu"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ವಿಜಯನ ಸತಿಯಿಂದ ಫಲವಾಯ್ತು ಅದು ಗಜೆಂದ್ರನಿಂದ ಧೋರ್ ಹಣ್ಣಾಯ್ತು ವರಶುಕ ಮುನಿಯಿಂದ ಫಲಪಕ್ವವಾಯಿತ ಅಜಮಿಳ ತಾನುಂಡ ರಸಸವಿದ",
+        "(ಹರಿನಾರಾಯಣ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Vijayana sathiyinda phalavaayitu adu gajendraNda dhor hannayitu varashuka muniyinda phalapakvavaayitu ajamil taanuMDa rasavid",
             "(Harinarayana)"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಕಾಮಿತ ಫಲವೆಂಬೋ ನಾಮ ವೊಂದಿರಲಾಗಿ ನೇಮ ಹೋಮ ಜಪ ತಪಗಳೇಕೆ ಸ್ವಾಮಿ ಶ್ರೀ ಪುರಂದರ ವಿಠ್ಠಲನ ನಾಮವ ನೇಮದಿಂದಲಿ ಭಜಿಸೇಲೋ ಮನವೇ",
+        "(ಹರಿನಾರಾಯಣ)"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Kaamita phalaveMbo Naama vondiralaagi nema homa japa tapagaleke swami Shri Purandara Vitthalana Naamava nemadalli bhajiselo manave",
             "(Harinarayana)"
           ]
         }
-      ]
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-  }
+  ]
 }

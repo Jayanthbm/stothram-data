@@ -1,15 +1,65 @@
 {
   "title": "ಯತಿರಾಜವಿಂಶತಿ",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "yathiraajavimshathi",
+    "title": "ಯತಿರಾಜವಿಂಶತಿ",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶ್ರೀ ಮಾಧವಾಂಘಿ ಜಲಜದ್ವಯ ನಿತ್ಯ ಸೇವಾ",
         "ಪ್ರೇಮಾ ವಿಲಾಸಯ ಪರಾಂಕುಶ ಪಾದ ಪದ್ಮಂ",
         "ಕಾಮಾದಿ ದೋಷ ಹರ ಆಶ್ರಿತ ಪದಾರಿತಾನಾಂ",
         "ರಾಮಾನುಜಂ ಯತಿಪತಿಂ ಪ್ರಣಮಾಮಿ ಮೂರ್ಧಾ"
-      ]
-    
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    } 
+  ]
+}

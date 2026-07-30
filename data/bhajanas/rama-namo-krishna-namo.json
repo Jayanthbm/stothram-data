@@ -1,362 +1,490 @@
 {
   "title": "ಶ್ರೀರಾಮ ನಮೋ ಕೃಷ್ಣ ನಮೋ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [
+      "en"
+    ],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "rama-namo-krishna-namo",
+    "title": "ಶ್ರೀರಾಮ ನಮೋ ಕೃಷ್ಣ ನಮೋ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ರಾಮ ನಮೋ ರಾಮ ನಮೋ ಕೃಷ್ಣ ನಮೋ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಅಯೋಧ್ಯೆ ವಾಸಿ ರಾಮ ನಮೋ",
-        "ಗೋಕುಲ ವಾಸಿ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ದಶರಥ ನಂದನ ರಾಮ ನಮೋ",
-        "ವಸುದೇವ ನಂದನ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಕೌಸಲ್ಯ ನಂದನ ರಾಮ ನಮೋ",
-        "ದೇವಕಿ ನಂದನ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಅಹಲ್ಯೋದ್ಧಾರಕ ರಾಮ ನಮೋ",
-        "ಕುಬ್ಜ್ಯೋದ್ದಾರಕ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ತಾಟಕಿ ನಾಶನ ರಾಮ ನಮೋ",
-        "ಪೂತನಿ ಸೂದನ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ವಾಲೀ ಮರ್ಧನ ರಾಮ ನಮೋ",
-        "ಕಾಳೀ ನರ್ತನ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಸುಗ್ರೀವ ಪ್ರಿಯ ರಾಮ ನಮೋ",
-        "ಪಾರ್ಥ ಪ್ರಿಯ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಅಂಜನಿ ವರದಾ ರಾಮ ನಮೋ",
-        "ಅಕ್ರೂರ ವರದಾ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ರಾವಣ ನಾಶಕ ರಾಮ ನಮೋ",
-        "ಕಂಸ ದ್ವಂಸಕ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಸೀತಾ ಕಾಂತ ರಾಮ ನಮೋ",
-        "ರುಕ್ಮಿಣಿ ವಲ್ಲಭ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಭಕ್ತ ವತ್ಸಲಾ ರಾಮ ನಮೋ",
-        "ಭಕ್ತ ಪ್ರಿಯ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಆನಂದ ಮೂರ್ತಿ ರಾಮ ನಮೋ",
-        "ಗಾನ ವಿನೋದ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಅನಾಥ ರಕ್ಷಕ ರಾಮ ನಮೋ",
-        "ಆಪಾದ್ಭಾಂದವ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಧರ್ಮ ಮೂರ್ತಿ ರಾಮ ನಮೋ",
-        "ಧರ್ಮ ಪಾಲಕ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಜಯ ಜಯ ಜಯ ಜಯ ರಾಮ ನಮೋ",
-        "ಜಯ ಜಯ ಜಯ ಜಯ ಕೃಷ್ಣ ನಮೋ"
-      ]
-    }
-  ],
-  "translations": {
-    "kn": {
-      "title": "ಶ್ರೀರಾಮ ಕೃಷ್ಣ ಭಜನೆ",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSerif"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
-            "ರಾಮ ನಮೋ ರಾಮ ನಮೋ ಕೃಷ್ಣ ನಮೋ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಅಯೋಧ್ಯೆ ವಾಸಿ ರಾಮ ನಮೋ",
-            "ಗೋಕುಲ ವಾಸಿ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ದಶರಥ ನಂದನ ರಾಮ ನಮೋ",
-            "ವಸುದೇವ ನಂದನ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಕೌಸಲ್ಯ ನಂದನ ರಾಮ ನಮೋ",
-            "ದೇವಕಿ ನಂದನ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಅಹಲ್ಯೋದ್ಧಾರಕ ರಾಮ ನಮೋ",
-            "ಕುಬ್ಜ್ಯೋದ್ದಾರಕ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ತಾಟಕಿ ನಾಶನ ರಾಮ ನಮೋ",
-            "ಪೂತನಿ ಸೂದನ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ವಾಲೀ ಮರ್ಧನ ರಾಮ ನಮೋ",
-            "ಕಾಳೀ ನರ್ತನ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಸುಗ್ರೀವ ಪ್ರಿಯ ರಾಮ ನಮೋ",
-            "ಪಾರ್ಥ ಪ್ರಿಯ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಅಂಜನಿ ವರದಾ ರಾಮ ನಮೋ",
-            "ಅಕ್ರೂರ ವರದಾ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ರಾವಣ ನಾಶಕ ರಾಮ ನಮೋ",
-            "ಕಂಸ ದ್ವಂಸಕ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಸೀತಾ ಕಾಂತ ರಾಮ ನಮೋ",
-            "ರುಕ್ಮಿಣಿ ವಲ್ಲಭ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಭಕ್ತ ವತ್ಸಲಾ ರಾಮ ನಮೋ",
-            "ಭಕ್ತ ಪ್ರಿಯ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಆನಂದ ಮೂರ್ತಿ ರಾಮ ನಮೋ",
-            "ಗಾನ ವಿನೋದ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಅನಾಥ ರಕ್ಷಕ ರಾಮ ನಮೋ",
-            "ಆಪಾದ್ಭಾಂದವ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಧರ್ಮ ಮೂರ್ತಿ ರಾಮ ನಮೋ",
-            "ಧರ್ಮ ಪಾಲಕ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಜಯ ಜಯ ಜಯ ಜಯ ರಾಮ ನಮೋ",
-            "ಜಯ ಜಯ ಜಯ ಜಯ ಕೃಷ್ಣ ನಮೋ"
-          ]
-        }
-      ]
-    },
-    "en": {
-      "title": "Sri Rama Krishna Bhajane",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSans"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Rama Namo Rama Namo Krishna Namo Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅಯೋಧ್ಯೆ ವಾಸಿ ರಾಮ ನಮೋ",
+        "ಗೋಕುಲ ವಾಸಿ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Ayodhya Vaasi Rama Namo",
             "Gokula Vaasi Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ದಶರಥ ನಂದನ ರಾಮ ನಮೋ",
+        "ವಸುದೇವ ನಂದನ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Dasharatha Nandana Rama Namo",
             "Vasudeva Nandana Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಕೌಸಲ್ಯ ನಂದನ ರಾಮ ನಮೋ",
+        "ದೇವಕಿ ನಂದನ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Kausalya Nandana Rama Namo",
             "Devaki Nandana Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅಹಲ್ಯೋದ್ಧಾರಕ ರಾಮ ನಮೋ",
+        "ಕುಬ್ಜ್ಯೋದ್ದಾರಕ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Ahalyoddharaka Rama Namo",
             "Kubjoddharaka Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ತಾಟಕಿ ನಾಶನ ರಾಮ ನಮೋ",
+        "ಪೂತನಿ ಸೂದನ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Taataki Naashana Rama Namo",
             "Putani Sudana Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ವಾಲೀ ಮರ್ಧನ ರಾಮ ನಮೋ",
+        "ಕಾಳೀ ನರ್ತನ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Vaali Mardana Rama Namo",
             "Kaali Nartana Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸುಗ್ರೀವ ಪ್ರಿಯ ರಾಮ ನಮೋ",
+        "ಪಾರ್ಥ ಪ್ರಿಯ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Sugriva Priya Rama Namo",
             "Partha Priya Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅಂಜನಿ ವರದಾ ರಾಮ ನಮೋ",
+        "ಅಕ್ರೂರ ವರದಾ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Anjani Varada Rama Namo",
             "Akrura Varada Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ರಾವಣ ನಾಶಕ ರಾಮ ನಮೋ",
+        "ಕಂಸ ದ್ವಂಸಕ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Ravana Naashaka Rama Namo",
             "Kamsa Dvamsaka Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸೀತಾ ಕಾಂತ ರಾಮ ನಮೋ",
+        "ರುಕ್ಮಿಣಿ ವಲ್ಲಭ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Seeta Kanta Rama Namo",
             "Rukmini Vallabha Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಭಕ್ತ ವತ್ಸಲಾ ರಾಮ ನಮೋ",
+        "ಭಕ್ತ ಪ್ರಿಯ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Bhakta Vatsala Rama Namo",
             "Bhakta Priya Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಆನಂದ ಮೂರ್ತಿ ರಾಮ ನಮೋ",
+        "ಗಾನ ವಿನೋದ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Ananda Murti Rama Namo",
             "Gaana Vinoda Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಅನಾಥ ರಕ್ಷಕ ರಾಮ ನಮೋ",
+        "ಆಪಾದ್ಭಾಂದವ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Anaatha Rakshaka Rama Namo",
             "Apadbandhava Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಧರ್ಮ ಮೂರ್ತಿ ರಾಮ ನಮೋ",
+        "ಧರ್ಮ ಪಾಲಕ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Dharma Murti Rama Namo",
             "Dharma Paalaka Krishna Namo"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಜಯ ಜಯ ಜಯ ಜಯ ರಾಮ ನಮೋ",
+        "ಜಯ ಜಯ ಜಯ ಜಯ ಕೃಷ್ಣ ನಮೋ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Jaya Jaya Jaya Jaya Rama Namo",
             "Jaya Jaya Jaya Jaya Krishna Namo"
           ]
         }
-      ]
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-  }
+  ]
 }

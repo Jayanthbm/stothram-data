@@ -1,15 +1,65 @@
 {
   "title": "ಶ್ರೀಗುಣರತ್ನಕೋಶ",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "srigunarathnakosha",
+    "title": "ಶ್ರೀಗುಣರತ್ನಕೋಶ",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಉಲ್ಲಾಸಪಲ್ಲವಿತ ಪಾಲಿತ ಸಪ್ತಲೋಕೀ।",
         "ನಿರ್ವಾಹಕೋರಕಿತನೇಮ ಕಟಾಕ್ಷಲೀಲಾಂ",
         "ಶ್ರೀರಂಗಹರ್ಮ್ಯತಲ ಮಂಗಳದೀಪ ರೇಖಾಂ",
         "ಶ್ರೀರಂಗರಾಜ ಮಹಿಷೀಂ ಶ್ರಿಯಮಾಶ್ರಯಾಮಃ"
-      ]
-    
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
+  ]
+}
