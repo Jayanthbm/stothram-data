@@ -1,27 +1,93 @@
 {
   "title": "ಶ್ರೀ ಗರುಡ ದಂಡಕಂ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "garuda-dandakam",
+    "title": "ಶ್ರೀ ಗರುಡ ದಂಡಕಂ",
+    "category": "stothras",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶ್ರೀಮಾನ್ ವೇಂಕಟನಾಥಾರ್ಯಃ ಕವಿತಾರ್ಕಿಕಕೇಸರೀ |",
         "ವೇದಾಂತಾಚಾರ್ಯವರ್ಯೋ ಮೇ ಸನ್ನಿಧತ್ತಾಂ ಸದಾಹೃದಿ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನಮಃ ಪನ್ನಗನದ್ಧಾಯ ವೈಕುಂಠವಶವರ್ತಿನೇ |",
         "ಶ್ರುತಿಸಿಂಧು ಸುಧೋತ್ಪಾದ ಮಂದರಾಯ ಗರುತ್ಮತೇ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಗರುಡಮಖಿಲವೇದ ನೀಡಾಧಿರೂಢಂ",
         "ದ್ವಿಷತ್ಪೀಡನೋತ್ಕಂಠಿತಾಕುಂಠ ವೈಕುಂಠಪೀಠೀ",
         "ಕೃತಸ್ಕಂಧಮೀಡೇ ಸ್ವನೀಡಾಗತಿಪ್ರೀತರುದ್ರಾ ಸುಕೀರ್ತಿಸ್ತನಾಭೋಗ",
@@ -29,11 +95,25 @@
         "ವೇಪಮಾನದ್ವಿ ಜಿಹ್ವಾಧಿ ಪಾಕಲ್ಪ ವಿಷ್ಫಾರ್ಯಮಾಣ",
         "ಸ್ಫಟಾವಾಟಿಕಾ ರತ್ನ ರೋಚಿಶ್ಛಟಾ ರಾಜಿನೀರಾಜಿತಂ",
         "ಕಾಂತಿಕಲ್ಲೋಲಿನೀ ರಾಜಿತಮ್ ||1||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಜಯ ಗರುಡ ಸುಪರ್ಣ ದರ್ವೀಕರಾಹಾರ",
         "ದೇವಾಧಿಪಾಹಾರ ಹಾರಿನ್ ದಿವೌಕಸ್ಪತಿ ಕ್ಷಿಪ್ತದಂಭೋಳಿ",
         "ಧಾರಾಕಿಣಾಕಲ್ಪ ಕಲ್ಪಾಂತ ವಾತೂಲ ಕಲ್ಪೋದಯಾನಲ್ಪ",
@@ -41,11 +121,25 @@
         "ನಿರ್ಧಾರಿತೋತ್ಕರ್ಷ ಸಂಕರ್ಷಣಾತ್ಮನ್",
         "ಗರುತ್ಮನ್ ಮರುತ್ಪಂಚಕಾಧೀಶ ಸತ್ಯಾದಿಮೂರ್ತೇ ನ ಕಶ್ಚಿತ್",
         "ಸಮಸ್ತೇ ನಮಸ್ತೇ ಪುನಸ್ತೇ ನಮಃ ||2||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನಮ ಇದಮಜಹತ್ಸ ಪರ್ಯಾಯ ಪರ್ಯಾಯ",
         "ನಿರ್ಯಾತ ಪಕ್ಷಾನಿಲಾಸ್ಫಾಲ ನೋದ್ವೇಲಪಾಥೋಧಿ",
         "ವೀಚೀ ಚಪೇಟಾಹತಾ ಗಾಧ ಪಾತಾಳ ಭಾಂಕಾರ",
@@ -54,11 +148,25 @@
         "ನೃತ್ಯದ್ಭುಜಂಗ ಭ್ರುವೇ ವಜ್ರಿಣೇ ದಂಷ್ಟ್ರಯಾ",
         "ತುಭ್ಯಮಧ್ಯಾತ್ಮವಿದ್ಯಾ ವಿಧೇಯಾ ವಿಧೇಯಾ",
         "ಭವದ್ದಾಸ್ಯಮಾಪಾದಯೇಥಾ ದಯೇಥಾಶ್ಚ ಮೇ ||3||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಮನುರನುಗತ ಪಕ್ಷಿವಕ್ತ್ರ ಸ್ಫುರತ್ತಾರಕಸ್ತಾವಕಶ್ಚಿತ್ರ",
         "ಭಾನುಪ್ರಿಯಾ ಶೇಖರಸ್ತ್ರಾಯತಾಂ ನಸ್ತ್ರಿವರ್ಗಾಪವರ್ಗ",
         "ಪ್ರಸೂತಿಃ ಪರವ್ಯೋಮಧಾಮನ್ ವಲದ್ವೇಷಿದರ್ಪ",
@@ -66,32 +174,99 @@
         "ಪರಾಂ ಭಕ್ತಿಧೇನುಂ ಜಗನ್ಮೂಲಕಂದೇ ಮುಕುಂದೇ",
         "ಮಹಾನಂದದೋಗ್ಧ್ರೀಂ ದಧೀಥಾ ಮುಧಾ",
         "ಕಾಮ ಹೀನಾಮ ಹೀನಾಮ ಹೀನಾಂತಕ ||4||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಷಟ್ತ್ರಿಂಶದ್ಗಣಚರಣೋ ನರಪರಿಪಾಟೀನವೀನಗುಂಭಗಣಃ |",
         "ವಿಷ್ಣುರಥದಂಡಕೋಽಯಂ ವಿಘಟಯತು ವಿಪಕ್ಷವಾಹಿನೀವ್ಯೂಹಮ್ ||5||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಚಿತ್ರಸಿದ್ಧಿದಃ ಸೋಽಯಂ ವೇಂಕಟೇಶವಿಪಶ್ಚಿತಾ |",
         "ಗರುಡಧ್ವಜತೋಷಾಯ ಗೀತೋ ಗರುಡದಂಡಕಃ ||6||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕವಿತಾರ್ಕಿಕಸಿಂಹಾಯ ಕಳ್ಯಾಣಗುಣಶಾಲಿನೇ |",
         "ಶ್ರೀಮತೇ ವೇಂಕಟೇಶಾಯ ವೇದಾಂತಗುರವೇ ನಮಃ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": ["ಶ್ರೀಮತೇ ನಿಗಮಾಂತಮಹಾದೇಶಿಕಾಯ ನಮಃ |"]
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಶ್ರೀಮತೇ ನಿಗಮಾಂತಮಹಾದೇಶಿಕಾಯ ನಮಃ |"
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
   ]
 }

@@ -4,13 +4,13 @@
       "id": 1,
       "title": "Vedokta Mantrapushpam",
       "displayTitle": "ವೇದೋಕ್ತ ಮನ್ತ್ರಪುಷ್ಪಂ",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/data/mantrapushpam/vedokthamantrapushpam.json"
+      "dataUrl": "/data/mantrapushpam/vedokthamantrapushpam"
     },
     {
       "id": 2,
       "title": "Mantrapushpam",
       "displayTitle": "ಮನ್ತ್ರಪುಷ್ಪಂ",
-      "dataUrl": "https://jayanthbm.github.io/stothram-data/data/mantrapushpam/mantrapushpam.json"
+      "dataUrl": "/data/mantrapushpam/mantrapushpam"
     }
   ]
 }

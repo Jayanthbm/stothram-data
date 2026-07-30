@@ -1,93 +1,294 @@
 {
   "title": "ಮಂಗಲಂ ಕೋಸಲೇಂದ್ರಾಯ(ರಾಮ ಮಂಗಲಂ)",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "mangalam-kosalendraya",
+    "title": "ಮಂಗಲಂ ಕೋಸಲೇಂದ್ರಾಯ(ರಾಮ ಮಂಗಲಂ)",
+    "category": "stothras",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಮಂಗಲಂ ಕೋಸಲೇಂದ್ರಾಯ ಮಹನೀಯ ಗುಣಾಬ್ಧಯೆ|",
         "ಚಕ್ರವರ್ತೀ ತನೂಜಾಯ ಸಾರ್ವಭೌಮಾಯ ಮಂಗಲಂ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವೇದವೇದಾಂತ ವೇದ್ಯಾಯ ಮೇಘಶ್ಯಾಮಲ ಮೂರ್ತಯೇ",
         "ಪುಂಸಾಂ ಮೋಹನರೂಪಾಯ ಪುಣ್ಯಶ್ಲೋಕಾಯ ಮಂಗಲಂ |"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಶ್ವಾಮಿತ್ರಾಂತರಂಗಾಯ ಮಿಥಿಲಾ ನಗರೀಪತೇ",
         "ಭಾಗ್ಯಾನಾಂ ಪರಿಪಾಕಾಯ ಭವ್ಯರೂಪಾಯ ಮಂಗಲಂ|"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪಿತೃಭಕ್ತಾಯ ಸತತಂ ಭ್ರಾತೃಭಿಃ ಸಹ ಸೀತಯಾ",
         "ನಂದಿತಾಖಿಲ ಲೋಕಾಯ ರಾಮಭದ್ರಾಯ ಮಂಗಲಂ|"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ತೃಕ್ತ ಸಾಕೇತ ವಾಸಾಯ ಚಿತ್ರಕೂಟವಿಹಾರಿಣೇ ",
         "ಸೇವ್ಯಾಯ ಸರ್ವಯಮಿನಾಂ ಧೀರೋಧಾರಾಯ ಮಂಗಲಂ |"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸೌಮಿತ್ರಿಣಾ ಚ ಜಾನಕ್ಯಾ ಚಾಪ ಬಾಣಾಸಿ ಧಾರಿಣೇ",
         "ಸಂಸೇವ್ಯಾಯ ಸದಾ ಭಕ್ತ್ಯಾ ಸ್ವಾಮಿನೇ ಮಮ ಮಂಗಲಂ |"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ದಂಡಕಾರಣ್ಯ ವಾಸಾಯ ಖಂಡಿತಾಮರಶತ್ರವೇ",
         "ಗೃಧ್ರರಾಜಾಯ ಭಕ್ತಾಯ ಮುಕ್ತಿದಾಯಾಸ್ತು ಮಂಗಲಂ"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸಾದರಂ ಶಬರೀದತ್ತ ಫಲ ಮೂಲಾಭಿಲಾಷಿಣೇ",
         "ಸೌಲಭ್ಯ ಪರಿಪೂರ್ಣಾಯ ಸತ್ವೋದ್ರಿಕ್ತಾಯ ಮಂಗಲಂ|"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಹನುಮತ್ಸಮವೇತಾಯ ಹರೀಶಾಭೀಷ್ಟದಾಯಿನೇ ",
         "ವಾಲಿಪ್ರಮಥನಾಯಾಸ್ತು ಮಹಾಧೀರಾಯ ಮಂಗಲಂ|"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶ್ರೀಮತೇ ರಘುವೀರಾಯ ಸೇತೂಲ್ಲಂಘಿತ ಸಿಂಧವೇ",
         "ಜಿತರಾಕ್ಷಸ ರಾಜಾಯ ರಣಧೀರಾಯ ಮಂಗಲಂ|"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "*ಆಸಾದ್ಯ ನಗರೀಂ ದಿವ್ಯಾಂ ಅಭಿಷಿಕ್ತಾಯ ಸೀತಯಾ",
         "ರಾಜಾಧಿರಾಜರಾಜಾಯ ರಾಮಭದ್ರಾಯ ಮಂಗಲಂ|"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಮಕ್ಕಳಾ ಶಾಸನಪರೈರ್ಮದಾಚಾರ್ಯ ಪುರೋಗಮೈ:",
         "ಸರ್ವೈಶ್ಚ ಪೂರ್ವೈರಾಚಾರ್ಯೈ: ಸತ್ಕೃತಾಯಾಸ್ತು ಮಂಗಲಂ |"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
   ]
 }

@@ -1,100 +1,287 @@
 {
   "title": "ಕಾಮಾಸಿಕಾಷ್ಟಕಂ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "kamaasikashtakam",
+    "title": "ಕಾಮಾಸಿಕಾಷ್ಟಕಂ",
+    "category": "stothras",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶ್ರೀಮಾನ್ವೇಂಕಟನಾಥಾರ್ಯಃ ಕವಿತಾರ್ಕಿಕ ಕೇಸರೀ |",
         "ವೇದಾಂತಾಚಾರ್ಯವರ್ಯೋ ಮೇ ಸನ್ನಿಧತ್ತಾಂ ಸದಾ ಹೃದಿ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶ್ರುತೀನಾಮುತ್ತರಂ ಭಾಗಂ ವೇಗವತ್ಯಾಶ್ಚ ದಕ್ಷಿಣಮ್ |",
         "ಕಾಮಾ ದಧಿವಸನ್ ಜೀಯಾತ್ ಕಶ್ಚಿದದ್ಭುತ ಕೇಸರೀ ||೧||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ತಪನೇಂದ್ವಗ್ನಿ ನಯನಃ ತಾಪಾನ ಪಚಿನೋತು ನಃ |",
         "ತಾಪನೀಯ ರಹಸ್ಯಾನಾಂ ಸಾರಃ ಕಾಮಾಸಿಕಾ ಹರಿಃ ||೨||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಆಕಂಠಮಾದಿಪುರುಷಂ",
         "ಕಂಠೀರವಮುಪರಿ ಕುಂಠಿತಾರಾತಿಮ್ |",
         "ವೇಗೋಪ ಕಂಠಸಂಗಾತ್",
         "ವಿಮುಕ್ತ ವೈಕುಂಠ ಬಹುಮತಿಮುಪಾಸೇ ||೩||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಬಂಧುಮಖಿಲಸ್ಯ ಜಂತೋಃ",
         "ಬಂಧುರ ಪರ್ಯಂಕ ಬಂಧ ರಮಣೀಯಮ್ |",
         "ವಿಷಮ ವಿಲೋಚನ ಮೀಡೇ",
         "ವೇಗವತೀ ಪುಳಿನಕೇಳಿ ನರಸಿಂಹಮ್ ||೪||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸ್ವಸ್ಥಾನೇಷು ಮರುದ್ಗಣಾನ್ ನಿಯಮಯನ್ ಸ್ವಾಧೀನ ಸರ್ವೇಂದ್ರಿಯಃ",
         "ಪರ್ಯಂಕಸ್ಥಿರ ಧಾರಣಾ ಪ್ರಕಟಿತ ಪ್ರತ್ಯಙ್ಮುಖಾವಸ್ಥಿತಿಃ |",
         "ಪ್ರಾಯೇಣ ಪ್ರಣಿಪೇದುಷಃ ಪ್ರಭುರಸೌ ಯೋಗಂ ನಿಜಂ ಶಿಕ್ಷಯನ್",
         "ಕಾಮಾನಾ ತನುತಾದಶೇಷ ಜಗತಾಂ ಕಾಮಾಸಿಕಾ ಕೇಸರೀ ||೫||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಕಸ್ವರ ನಖಸ್ವರು ಕ್ಷತಹಿರಣ್ಯ ವಕ್ಷಃಸ್ಥಲೀ",
         "ನಿರರ್ಗಲ ವಿನಿರ್ಗಲ ದ್ರುಧಿರ ಸಿಂಧು ಸಂಧ್ಯಾಯಿತಾಃ |",
         "ಅವಂತು ಮದನಾಸಿಕಾ ಮನುಜಪಂಚ ವಕ್ತ್ರಸ್ಯ ಮಾಂ",
         "ಅಹಂಪ್ರಥಮಿಕಾ ಮಿಥಃ ಪ್ರಕಟಿತಾ ಹವಾ ಬಾಹವಃ ||೬||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸಟಾಪಟಲ ಭೀಷಣೇ ಸರಭಸಾಟ್ಟಹಾಸೋದ್ಭಟೇ",
         "ಸ್ಫುರತ್ ಕ್ರುಧಿಪರಿಸ್ಫುಟ ಭ್ರುಕುಟಿಕೇಪಿ ವಕ್ತ್ರೇ ಕೃತೇ |",
         "ಕೃಪಾಕಪಟ ಕೇಸರಿನ್ ದನುಜ ಡಿಂಭದತ್ತಸ್ತನಾ",
         "ಸರೋಜ ಸದೃಶಾ ದೃಶಾ ವ್ಯತಿವಿಷಜ್ಯ ತೇ ವ್ಯಜ್ಯತೇ ||೭||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ತ್ವಯಿ ರಕ್ಷತಿ ರಕ್ಷಕೈಃ ಕಿಮನ್ಯೈ-",
         "-ಸ್ತ್ವಯಿ ಚಾರಕ್ಷತಿ ರಕ್ಷಕೈಃ ಕಿಮನ್ಯೈಃ |",
         "ಇತಿ ನಿಶ್ಚಿತಧೀಃ ಶ್ರಯಾಮಿ ನಿತ್ಯಂ",
         "ನೃಹರೇ ವೇಗವತೀ ತಟಾಶ್ರಯಂ ತ್ವಾಮ್ ||೮||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಇತ್ಥಂ ಸ್ತುತಃ ಸಕೃದಿಹಾಷ್ಟಭಿರೇಷ ಪದ್ಯೈಃ",
         "ಶ್ರೀವೇಂಕಟೇಶರಚಿತೈಸ್ತ್ರಿದಶೇಂದ್ರ ವಂದ್ಯಃ |",
         "ದುರ್ದಾಂತ ಘೋರದುರಿತದ್ವಿರದೇಂದ್ರ ಭೇದೀ",
         "ಕಾಮಾಸಿಕಾ ನರಹರಿರ್ವಿತನೋತು ಕಾಮಾನ್ ||೯||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕವಿತಾರ್ಕಿಕಸಿಂಹಾಯ ಕಳ್ಯಾಣಗುಣಶಾಲಿನೇ |",
         "ಶ್ರೀಮತೇ ವೇಂಕಟೇಶಾಯ ವೇದಾಂತಗುರವೇ ನಮಃ"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
   ]
 }

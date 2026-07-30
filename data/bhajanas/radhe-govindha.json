@@ -1,209 +1,304 @@
 {
   "title": "ರಾಧೆ ಗೋವಿಂದಾ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [
+      "en"
+    ],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "radhe-govindha",
+    "title": "ರಾಧೆ ಗೋವಿಂದಾ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ರಾಧೆ ರಾಧೆ ರಾಧೆ ರಾಧೆ ರಾಧೆ ಗೋವಿಂದಾ| ಬೃಂದಾವನ ಚೆಂದಾ|| ಅನಾಥನಾಥ ದೀನಬಂಧು| ರಾಧೆ ಗೋವಿಂದಾ|| ರಾಧೆ ರಾಧೆ ||ಪ||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ನಂದಕುಮಾರ| ನವನೀತ ಚೋರ| ರಾಧೆ ಗೋವಿಂದ|| ಬೃಂದಾವನ ಚೆಂದಾ|| ಅನಾಥನಾಥ ದೀನಬಂಧು| ರಾಧೆ ಗೋವಿಂದಾ|| ರಾಧೆ ರಾಧೆ||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಪುರಾಣ ಪುರುಷ ಪುಂಡರಿಕಾಕ್ಷ| ರಾಧೆ ಗೋವಿಂದ|| ಬೃಂದಾವನ ಚೆಂದಾ|| ಅನಾಥನಾಥ ದೀನಬಂಧು| ರಾಧೆ ಗೋವಿಂದಾ||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಪಂಡರಿನಾಥ| ಪಾಂಡುರಂಗ| ರಾಧೆ ಗೋವಿಂದ|| ಬೃಂದಾವನ ಚೆಂದಾ|| ಅನಾಥನಾಥ ದೀನಬಂಧು| ರಾಧೆ ಗೋವಿಂದಾ||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಕಂಸ ಮರ್ಧನ| ಕಾಳಿಂಗ ನರ್ತನ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ದೇವಕಿ ಪುತ್ರ ದೀನ ದಯಾಳು| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಯಶೋದೆ ಬಾಲ ಯದು ಕುಲತಿಲಕ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಭಕ್ತ ವತ್ಸಲ ಭಾಗವತ ಪ್ರಿಯ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಗೋಕುಲವಾಸ ನವನಿತಚೋರ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಜೈ ಜೈ ವಿಠ್ಠಲ ಜಯಹರಿ  ವಿಠ್ಠಲ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
-      ]
-    }
-  ],
-  "translations": {
-    "kn": {
-      "title": "ರಾಧೆ ಗೋವಿಂದಾ",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSerif"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
-            "ರಾಧೆ ರಾಧೆ ರಾಧೆ ರಾಧೆ ರಾಧೆ ಗೋವಿಂದಾ| ಬೃಂದಾವನ ಚೆಂದಾ|| ಅನಾಥನಾಥ ದೀನಬಂಧು| ರಾಧೆ ಗೋವಿಂದಾ|| ರಾಧೆ ರಾಧೆ ||ಪ||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ನಂದಕುಮಾರ| ನವನೀತ ಚೋರ| ರಾಧೆ ಗೋವಿಂದ|| ಬೃಂದಾವನ ಚೆಂದಾ|| ಅನಾಥನಾಥ ದೀನಬಂಧು| ರಾಧೆ ಗೋವಿಂದಾ|| ರಾಧೆ ರಾಧೆ||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಪುರಾಣ ಪುರುಷ ಪುಂಡರಿಕಾಕ್ಷ| ರಾಧೆ ಗೋವಿಂದ|| ಬೃಂದಾವನ ಚೆಂದಾ|| ಅನಾಥನಾಥ ದೀನಬಂಧು| ರಾಧೆ ಗೋವಿಂದಾ||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಪಂಡರಿನಾಥ| ಪಾಂಡುರಂಗ| ರಾಧೆ ಗೋವಿಂದ|| ಬೃಂದಾವನ ಚೆಂದಾ|| ಅನಾಥನಾಥ ದೀನಬಂಧು| ರಾಧೆ ಗೋವಿಂದಾ||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಕಂಸ ಮರ್ಧನ| ಕಾಳಿಂಗ ನರ್ತನ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ದೇವಕಿ ಪುತ್ರ ದೀನ ದಯಾಳು| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಯಶೋದೆ ಬಾಲ ಯದು ಕುಲತಿಲಕ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಭಕ್ತ ವತ್ಸಲ ಭಾಗವತ ಪ್ರಿಯ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಗೋಕುಲವಾಸ ನವನಿತಚೋರ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಜೈ ಜೈ ವಿಠ್ಠಲ ಜಯಹರಿ  ವಿಠ್ಠಲ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
-          ]
-        }
-      ]
-    },
-    "en": {
-      "title": "Radhe Govinda",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSans"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Radhe Radhe Radhe Radhe Radhe Govinda| Brindavana Chanda|| Anathanatha Dinabandhu| Radhe Govinda|| Radhe Radhe ||P||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ನಂದಕುಮಾರ| ನವನೀತ ಚೋರ| ರಾಧೆ ಗೋವಿಂದ|| ಬೃಂದಾವನ ಚೆಂದಾ|| ಅನಾಥನಾಥ ದೀನಬಂಧು| ರಾಧೆ ಗೋವಿಂದಾ|| ರಾಧೆ ರಾಧೆ||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Nandakumara| Navaneeta Chora| Radhe Govinda|| Brindavana Chanda|| Anathanatha Dinabandhu| Radhe Govinda|| Radhe Radhe||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪುರಾಣ ಪುರುಷ ಪುಂಡರಿಕಾಕ್ಷ| ರಾಧೆ ಗೋವಿಂದ|| ಬೃಂದಾವನ ಚೆಂದಾ|| ಅನಾಥನಾಥ ದೀನಬಂಧು| ರಾಧೆ ಗೋವಿಂದಾ||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Purana Purusha Pundarikaksha| Radhe Govinda|| Brindavana Chanda|| Anathanatha Dinabandhu| Radhe Govinda||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪಂಡರಿನಾಥ| ಪಾಂಡುರಂಗ| ರಾಧೆ ಗೋವಿಂದ|| ಬೃಂದಾವನ ಚೆಂದಾ|| ಅನಾಥನಾಥ ದೀನಬಂಧು| ರಾಧೆ ಗೋವಿಂದಾ||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Pandarinatha| Panduranga| Radhe Govinda|| Brindavana Chanda|| Anathanatha Dinabandhu| Radhe Govinda||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಕಂಸ ಮರ್ಧನ| ಕಾಳಿಂಗ ನರ್ತನ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Kamsa Mardhana| Kalinga Nartana| Radhe Govinda Brindavana Chanda Anathanatha Dinabandhu| Radhe Govinda||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ದೇವಕಿ ಪುತ್ರ ದೀನ ದಯಾಳು| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Devaki Putra Deena Dayalu| Radhe Govinda Brindavana Chanda Anathanatha Dinabandhu| Radhe Govinda||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಯಶೋದೆ ಬಾಲ ಯದು ಕುಲತಿಲಕ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Yashoda Bala Yadu Kulatilaka| Radhe Govinda Brindavana Chanda Anathanatha Dinabandhu| Radhe Govinda||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಭಕ್ತ ವತ್ಸಲ ಭಾಗವತ ಪ್ರಿಯ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Bhakta Vatsala Bhagavata Priya| Radhe Govinda Brindavana Chanda Anathanatha Dinabandhu| Radhe Govinda||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಗೋಕುಲವಾಸ ನವನಿತಚೋರ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Gokula Vasa Navaneeta Chora| Radhe Govinda Brindavana Chanda Anathanatha Dinabandhu| Radhe Govinda||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಜೈ ಜೈ ವಿಠ್ಠಲ ಜಯಹರಿ  ವಿಠ್ಠಲ| ರಾಧೆಗೋವಿಂದ ಬೃಂದಾವನ ಚೆಂದಾ ಅನಾಥನಾದ ಧೀನಬಂದು| ರಾಧೆ ಗೋವಿಂದಾ||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Jai Jai Vitthala Jayahari Vitthala| Radhe Govinda Brindavana Chanda Anathanatha Dinabandhu| Radhe Govinda||"
           ]
         }
-      ]
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-  }
+  ]
 }

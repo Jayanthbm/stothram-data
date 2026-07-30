@@ -1,18 +1,68 @@
 {
   "title": "ಶರಣಾಗತಿಗದ್ಯಂ",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "sharanagathigadyam",
+    "title": "ಶರಣಾಗತಿಗದ್ಯಂ",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಭಗವನ್ನಾರಾಯಣಾಭಿ ಮತಾನುರೂಪ ಸ್ವರೂಪ ರೂಪ",
         "ಗುಣವಿಭವೈಶ್ವರ್ಯ ಶೀಲಾದ್ಯನವದಿಕ",
-        "ಅತಿಶಯಾ ಸಂಖ್ಯೇಯ ಕಲ್ಯಾಣ ಗುಣಗಣಾಂ", 
+        "ಅತಿಶಯಾ ಸಂಖ್ಯೇಯ ಕಲ್ಯಾಣ ಗುಣಗಣಾಂ",
         "ಪದ್ಮವನಾಲಯಾಂ ಭಗವತೀಂ ಶ್ರಿಯಂ ದೇವೀಂ",
         "ನಿತ್ಯಾನುಪಾಯಿನೀಂ ನಿರವದ್ಯಾಂ ದೇವದೇವ ದಿವ್ಯಮಹಿಷೀಂ",
         "ಅಖಿಲ ಜಗನ್ಮಾತರಂ ಅಸ್ಮನ್ಮಾತರಂ",
         "ಅಶರಣ್ಯ ಶರಣ್ಯಾಂ ಅನನ್ಯ ಶರಣಃ ಶರಣಂ ಅಹಂ ಪ್ರಪದ್ಯೇ"
-      ]
-    
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
+  ]
+}

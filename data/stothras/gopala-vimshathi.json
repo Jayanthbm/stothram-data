@@ -1,210 +1,565 @@
 {
   "title": "ಗೋಪಾಲ ವಿಂಶತಿ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "gopala-vimshathi",
+    "title": "ಗೋಪಾಲ ವಿಂಶತಿ",
+    "category": "stothras",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶ್ರೀಮಾನ್ವೇಂಕಟನಾಥಾರ್ಯಃ ಕವಿತಾರ್ಕಿಕ ಕೇಸರೀ |",
         "ವೇದಾಂತಾಚಾರ್ಯವರ್ಯೋ ಮೇ ಸನ್ನಿಧತ್ತಾಂ ಸದಾ ಹೃದಿ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಂದೇ ಬೃಂದಾವನಚರಂ ವಲ್ಲವೀ ಜನವಲ್ಲಭಮ್ |",
         "ಜಯಂತೀ ಸಂಭವಂ ಧಾಮ ವೈಜಯಂತೀ ವಿಭೂಷಣಮ್ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಾಚಂ ನಿಜಾಂಕರಸಿಕಾಂ ಪ್ರಸಮೀಕ್ಷಮಾಣಃ",
         "ವಕ್ತ್ರಾರವಿಂದ ವಿನಿವೇಶಿತ ಪಾಂಚಜನ್ಯಃ |",
         "ವರ್ಣತ್ರಿಕೋಣ ರುಚಿರೇ ವರಪುಂಡರೀಕೇ",
         "ಬದ್ಧಾಸನೋ ಜಯತಿ ವಲ್ಲವ ಚಕ್ರವರ್ತೀ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಆಮ್ನಾಯಗಂಧಿ ರುದಿತ ಸ್ಫುರಿತಾ ಧರೋಷ್ಠಂ",
         "ಆಸ್ರಾ ವಿಲೇಕ್ಷಣ ಮನುಕ್ಷಣ ಮಂದಹಾಸಮ್ |",
         "ಗೋಪಾಲ ಡಿಂಭವಪುಷಂ ಕುಹನಾಜನನ್ಯಾಃ",
         "ಪ್ರಾಣಸ್ತನಂಧಯಮವೈಮಿ ಪರಂ ಪುಮಾಂಸಮ್ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಆವಿರ್ಭವತ್ವ ನಿಭೃತಾಭರಣಂ ಪುರಸ್ತಾತ್",
         "ಆಕುಂಚಿತೈಕ ಚರಣಂ ನಿಭೃತಾನ್ಯ ಪಾದಮ್ |",
         "ದಧ್ನಾ ನಿಮಂಥ ಮುಖರೇಣ ನಿಬದ್ಧತಾಳಂ",
         "ನಾಥಸ್ಯ ನಂದಭವನೇ ನವನೀತನಾಟ್ಯಮ್ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಹರ್ತುಂ ಕುಂಭೇ ವಿನಿಹಿತಕರಃ ಸ್ವಾದು ಹೈಯಂಗವೀನಂ",
         "ದೃಷ್ಟ್ವಾ ದಾಮಗ್ರಹಣ ಚಟುಲಾಂ ಮಾತರಂ ಜಾತರೋಷಾಮ್ |",
         "ಪಾಯಾದೀಷತ್ ಪ್ರಚಲಿತಪದೋ ನಾಪಗಚ್ಛನ್ ನ ತಿಷ್ಠನ್",
         "ಮಿಥ್ಯಾಗೋಪಃ ಸಪದಿ ನಯನೇ ಮೀಲಯನ್ ವಿಶ್ವಗೋಪ್ತಾ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವ್ರಜಯೋಷಿದಪಾಂಗ ವೇಧನೀಯಂ",
         "ಮಧುರಾ ಭಾಗ್ಯಮನನ್ಯ ಭೋಗ್ಯಮೀಡೇ |",
         "ವಸುದೇವವಧೂ ಸ್ತನಂಧಯಂ ತತ್",
         "ಕಿಮಪಿ ಬ್ರಹ್ಮ ಕಿಶೋರಭಾವದೃಶ್ಯಮ್ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪರಿವರ್ತಿತ ಕಂಧರಂ ಭಯೇನ",
         "ಸ್ಮಿತಫುಲ್ಲಾಧರ ಪಲ್ಲವಂ ಸ್ಮರಾಮಿ |",
         "ವಿಟಪಿತ್ವ ನಿರಾಸಕಂ ಕಯೋಶ್ಚಿತ್",
         "ವಿಪುಲೋಲೂಖಲ ಕರ್ಷಕಂ ಕುಮಾರಮ್ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನಿಕಟೇಷು ನಿಶಾಮಯಾಮಿ ನಿತ್ಯಂ",
         "ನಿಗಮಾಂತೈರಧುನಾಽಪಿ ಮೃಗ್ಯಮಾಣಮ್ |",
         "ಯಮಳಾರ್ಜುನ ದೃಷ್ಟಬಾಲಕೇಳಿಂ",
         "ಯಮುನಾ ಸಾಕ್ಷಿಕಯೌವನಂ ಯುವಾನಮ್ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪದವೀಮದವೀಯಸೀಂ ವಿಮುಕ್ತೇಃ",
         "ಅಟವೀ ಸಂಪದಮಂಬು ವಾಹಯಂತೀಮ್ |",
         "ಅರುಣಾಧರ ಸಾಭಿಲಾಷವಂಶಾಂ",
         "ಕರುಣಾಂ ಕಾರಣಮಾನುಷೀಂ ಭಜಾಮಿ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅನಿಮೇಷ ನಿಷೇವಣೀ ಯಮಕ್ಷ್ಣೋಃ",
         "ಅಜಹದ್ಯೌವನಮಾವಿರಸ್ತು ಚಿತ್ತೇ |",
         "ಕಲಹಾಯಿತಕುಂತಲಂ ಕಲಾಪೈಃ",
         "ಕರುಣೋನ್ಮಾದಕವಿಭ್ರಮಂ ಮಹೋ ಮೇ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅನುಯಾಯಿ ಮನೋಜ್ಞ ವಂಶನಾಳೈಃ",
         "ಅವತು ಸ್ಪರ್ಶಿತ ವಲ್ಲವೀ ವಿಮೋಹೈಃ |",
         "ಅನಘಸ್ಮಿತ ಶೀತಲೈ ರಸೌ ಮಾಂ",
         "ಅನುಕಂಪಾ ಸರಿದಂಬುಜೈರಪಾಂಗೈಃ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಧರಾಹಿತ ಚಾರುವಂಶ ನಾಳಾಃ",
         "ಮಕುಟಾ ಲಂಬಿ ಮಯೂರ ಪಿಂಛಮಾಲಾಃ |",
         "ಹರಿನೀಲ ಶಿಲಾ ವಿಭಂಗನೀಲಾಃ",
         "ಪ್ರತಿಭಾಃ ಸಂತು ಮಮಾಂತಿಮಪ್ರಯಾಣೇ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಖಿಲಾ ನವಲೋಕಯಾಮಿ ಕಾಲಾನ್",
         "ಮಹಿಳಾಧೀನ ಭುಜಾಂತರಸ್ಯ ಯೂನಃ |",
         "ಅಭಿಲಾಷಪದಂ ವ್ರಜಾಂಗನಾನಾಂ",
         "ಅಭಿಲಾಪಕ್ರಮ ದೂರಮಾಭಿರೂಪ್ಯಮ್ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಹೃದಿ ಮುಗ್ಧಶಿಖಂಡಮಂಡನಃ",
         "ಲಿಖಿತಃ ಕೇನ ಮಮೈಷ ಶಿಲ್ಪಿನಾ |",
         "ಮದನಾತುರ ವಲ್ಲವಾಂಗನಾ-",
         "ವದನಾಂಭೋಜದಿವಾಕರೋ ಯುವಾ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಮಹಸೇ ಮಹಿತಾಯ ಮೌಳಿನಾ",
         "ವಿನತೇನಾಂಜಲಿ ಮಂಜನತ್ವಿಷೇ |",
         "ಕಲಯಾಮಿ ವಿಮುಗ್ಧವಲ್ಲವೀ-",
         "ವಲಯಾ ಭಾಷಿತ ಮಂಜುವೇಣವೇ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಜಯತಿ ಲಲಿತವೃತ್ತಿಂ ಶಿಕ್ಷಿತೋ ವಲ್ಲವೀನಾಂ",
         "ಶಿಥಿಲವಲಯ ಶಿಂಜಾ ಶೀತಲೈರ್ಹಸ್ತತಾಳೈಃ |",
         "ಅಖಿಲಭುವನರಕ್ಷಾ ಗೋಪವೇಷಸ್ಯ ವಿಷ್ಣೋಃ",
         "ಅಧರಮಣಿಸುಧಾಯಾಂ ಅಂಶವಾನ್ ವಂಶನಾಲಃ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಚಿತ್ರಾಕಲ್ಪಃ ಶ್ರವಸಿ ಕಲಯನ್ ಲಾಂಗಲೀ ಕರ್ಣಪೂರಂ",
         "ಬರ್ಹೋತ್ತಂಸ ಸ್ಫುರಿತಚಿಕುರೋ ಬಂಧುಜೀವಂ ದಧಾನಃ |",
         "ಗುಂಜಾಬದ್ಧಾ ಮುರಸಿ ಲಲಿತಾಂ ಧಾರಯನ್ ಹಾರಯಷ್ಟಿಂ",
         "ಗೋಪಸ್ತ್ರೀಣಾಂ ಜಯತಿ ಕಿತವಃ ಕೋಽಪಿ ಕೌಮಾರಹಾರೀ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಲೀಲಾಯಷ್ಟಿಂ ಕರಕಿಸಲಯೇ ದಕ್ಷಿಣೇ ನ್ಯಸ್ಯ ಧನ್ಯಾಂ",
         "ಅಂಸೇ ದೇವ್ಯಾಃ ಪುಲಕರುಚಿರೇ ಸನ್ನಿವಿಷ್ಟಾನ್ಯಬಾಹುಃ |",
         "ಮೇಘಶ್ಯಾಮೋ ಜಯತಿ ಲಲಿತೋ ಮೇಖಲಾದತ್ತವೇಣುಃ",
         "ಗುಂಜಾಪೀಡಸ್ಫುರಿತಚಿಕುರೋ ಗೋಪಕನ್ಯಾಭುಜಂಗಃ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪ್ರತ್ಯಾಲೀಢಸ್ಥಿತಿಮಧಿಗತಾಂ ಪ್ರಾಪ್ತಗಾಢಾಂಕಪಾಳಿಂ",
         "ಪಶ್ಚಾದೀಷನ್ಮಿಳಿತನಯನಾಂ ಪ್ರೇಯಸೀಂ ಪ್ರೇಕ್ಷಮಾಣಃ |",
         "ಭಸ್ತ್ರಾಯಂತ್ರಪ್ರಣಿಹಿತಕರೋ ಭಕ್ತಜೀವಾತುರವ್ಯಾತ್",
         "ವಾರಿಕ್ರೀಡಾನಿಬಿಡವಸನೋ ವಲ್ಲವೀವಲ್ಲಭೋ ನಃ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಾಸೋ ಹೃತ್ವಾ ದಿನಕರಸುತಾ ಸನ್ನಿಧೌ ವಲ್ಲವೀನಾಂ",
         "ಲೀಲಾಸ್ಮೇರೋ ಜಯತಿ ಲಲಿತಾಮಾಸ್ಥಿತಃ ಕುಂದಶಾಖಾಮ್ |",
         "ಸವ್ರೀಡಾಭಿಸ್ತದನು ವಸನೇ ತಾಭಿರಭ್ಯರ್ಥ್ಯಮಾನೇ",
         "ಕಾಮೀ ಕಶ್ಚಿತ್ ಕರಕಮಲಯೋರಂಜಲಿಂ ಯಾಚಮಾನಃ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಇತ್ಯನನ್ಯಮನಸಾ ವಿನಿರ್ಮಿತಾಂ",
         "ವೇಂಕಟೇಶಕವಿನಾ ಸ್ತುತಿಂ ಪಠನ್ |",
         "ದಿವ್ಯವೇಣುರಸಿಕಂ ಸಮೀಕ್ಷತೇ",
         "ದೈವತಂ ಕಿಮಪಿ ಯೌವತಪ್ರಿಯಮ್ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕವಿತಾರ್ಕಿಕಸಿಂಹಾಯ ಕಲ್ಯಾಣಗುಣಶಾಲಿನೇ |",
         "ಶ್ರೀಮತೇ ವೇಂಕಟೇಶಾಯ ವೇದಾಂತಗುರವೇ ನಮಃ"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
   ]
 }

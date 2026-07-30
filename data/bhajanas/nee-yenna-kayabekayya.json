@@ -1,86 +1,124 @@
 {
   "title": "ನೀ ಎನ್ನ ಕಾಯಬೇಕಯ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [
+      "en"
+    ],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "nee-yenna-kayabekayya",
+    "title": "ನೀ ಎನ್ನ ಕಾಯಬೇಕಯ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನೀ ಎನ್ನ ಕಾಯಬೇಕಯ್ಯ ಆಂಜನೇಯ ನೀ ಎನ್ನ ಕಾಯಬೇಕಯ್ಯ",
         "ನೀ ಎನ್ನ ಕಾಯಬೇಕು ನಾನು ನಿನ್ನ ಭಜಿಸಬೇಕು ನಾನು ನೀನು ಒಂದುಗೂಡಿ ರಾಮ ಭಜನೆಯ ಮಾಡಬೇಕಯ್ಯ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ದುಸ್ತರದಿ ಸಂಸಾರ ಜಲಧಿಯನು ರಾಮನಾಮದ ನೌಕೆಯಲ್ಲಿ ದಾಟಲು ಹೊರಟಿಹ ಪಯಣಿಗ ನಾನು ದಾಟಿಸಯ್ಯ ಅಂಬಿಗ ನೀನು"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಆ ಬ್ರಹ್ಮಚಾರಿ ನೀನು ಅದ್ವಿತೀಯ ಬಲಶಾಲಿ ನೀನು ರಾಮಭಕ್ತಿ ಭಂಡಾರವನು ಲೋಕಕೆಲ್ಲ ಸಾರಿದವನು"
-      ]
-    }
-  ],
-  "translations": {
-    "kn": {
-      "title": "ನೀ ಎನ್ನ ಕಾಯಬೇಕಯ",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSerif"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
-            "ನೀ ಎನ್ನ ಕಾಯಬೇಕಯ್ಯ ಆಂಜನೇಯ ನೀ ಎನ್ನ ಕಾಯಬೇಕಯ್ಯ",
-            "ನೀ ಎನ್ನ ಕಾಯಬೇಕು ನಾನು ನಿನ್ನ ಭಜಿಸಬೇಕು ನಾನು ನೀನು ಒಂದುಗೂಡಿ ರಾಮ ಭಜನೆಯ ಮಾಡಬೇಕಯ್ಯ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ದುಸ್ತರದಿ ಸಂಸಾರ ಜಲಧಿಯನು ರಾಮನಾಮದ ನೌಕೆಯಲ್ಲಿ ದಾಟಲು ಹೊರಟಿಹ ಪಯಣಿಗ ನಾನು ದಾಟಿಸಯ್ಯ ಅಂಬಿಗ ನೀನು"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಆ ಬ್ರಹ್ಮಚಾರಿ ನೀನು ಅದ್ವಿತೀಯ ಬಲಶಾಲಿ ನೀನು ರಾಮಭಕ್ತಿ ಭಂಡಾರವನು ಲೋಕಕೆಲ್ಲ ಸಾರಿದವನು"
-          ]
-        }
-      ]
-    },
-    "en": {
-      "title": "Nee Enna Kaayabekayya",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSans"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Nee enna kaayabekayya Aanjaneya nee enna kaayabekayya",
             "Nee enna kaayabeku naanu ninna bhajisabeku naanu neenu ondugoodi Rama bhajaneya maadabekayya"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ದುಸ್ತರದಿ ಸಂಸಾರ ಜಲಧಿಯನು ರಾಮನಾಮದ ನೌಕೆಯಲ್ಲಿ ದಾಟಲು ಹೊರಟಿಹ ಪಯಣಿಗ ನಾನು ದಾಟಿಸಯ್ಯ ಅಂಬಿಗ ನೀನು"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Dustaradi samsara jaladhiyanu Ramanamada naukeyalli daatalu horatiha payaniga naanu daatisayya ambiga neenu"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಆ ಬ್ರಹ್ಮಚಾರಿ ನೀನು ಅದ್ವಿತೀಯ ಬಲಶಾಲಿ ನೀನು ರಾಮಭಕ್ತಿ ಭಂಡಾರವನು ಲೋಕಕೆಲ್ಲ ಸಾರಿದವನು"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Aa brahmachaari neenu advitiya balashaali neenu Ramabhakti bhandaaraavanu lokakella saaridavanu"
           ]
         }
-      ]
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-  }
+  ]
 }

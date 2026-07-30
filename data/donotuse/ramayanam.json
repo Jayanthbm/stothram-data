@@ -1,48 +1,168 @@
 {
   "title": "ಶ್ರೀ ಮದ್ರಾಮಾಯಣಂ",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "ramayanam",
+    "title": "ಶ್ರೀ ಮದ್ರಾಮಾಯಣಂ",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ತಪಸ್ವಾಧ್ಯಾಯ ನಿರತಮ್ ತಪಸ್ವೀ ವಾಗ್ವಿದಾಂ ವರಮ್ ।",
         "ನಾರದಂ ಪರಿಪಪ್ರಚ್ಛ ವಾಲ್ಮೀಕೀರ್ಮುನಿ ಪುಙ್ಗವಮ್ |||"
-      ]
-    },  
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
+    },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಇಚ್ಛಾ ಮೋಹಿ ಮಹಾಬಾಹುಂ ರಘುವೀರಂ ಮಹಾಬಲಂ ।",
         "ಗಜೇನ ಮಹತಾ ಯಾಂತಂ ರಾಮಂ ಛತ್ರಾ ವೃತಾನನಂ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ತಂ ದೃಷ್ಟ್ವಾ ಶತ್ರು ಹಂತಾರಂ ಮಹರ್ಷೀಣಾಂ ಸುಖಾವಹಂ ",
         "ಬಭೂವ ಹೃಷ್ಟಾ ವೈದೇಹೀ ಭರ್ತಾರಂ ಪರಿಷಸ್ವಜೇ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ತತಸ್ಸ ಪ್ರಯತೋ ವೃಧ್ಧೋ ವಸಿಷ್ಠೋ ಬ್ರಾಹ್ಮಣೈಸ್ಸಹ",
         "ರಾಮಂ ರತ್ನಮಯೇ ಪೀಠೇ ಸಹಸೀತಂ ನ್ಯವೇಶಯತ್ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಸಿಷ್ಠೋ ವಾಮದೇವಶ್ಚ ಜಾಬಾಲಿರಥ ಕಾಶ್ಯಪಃ",
         "ಕಾತ್ಯಾಯನಸ್ಸುಯಜ್ಞಶ್ಚ ಗೌತಮೋ ವಿಜಯಸ್ತಥಾ ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಭ್ಯಷಿಂಚನ್ ನರವ್ಯಾಘ್ರಂ ಪ್ರಸನ್ನೇನ ಸುಗಂಧಿನಾ",
         "ಸಲಿಲೇನ ಸಹಸ್ರಾಕ್ಷಂ ವಸವೋ ವಾಸವಂ ಯಥಾ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
-    
+  ]
+}

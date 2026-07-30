@@ -1,194 +1,309 @@
 {
   "title": "ಹನುಮನೆ ತಂದೆಯೂ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [
+      "en"
+    ],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "hanumane-thandayu",
+    "title": "ಹನುಮನೆ ತಂದೆಯೂ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "start": 2,
+        "end": 20
+      },
+      "text": [
         "ಹನುಮನೆ ತಂದೆಯೂ ಹನುಮನೆ ತಾಯಿಯು ಹನುಮನೆ ಸಕಲವು ಜಗಕೆಲ್ಲ, ",
         "ಭದ್ರಾತೀರದ ಹನುಮನ ನೆನದರೆ  ಭವ ಭಂದನಗಳ ಭಯವಿಲ್ಲ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ವರ ಗುರು ವಾಲ್ಮೀಕಿಯು ತಾ ರಚಿಸಿದ ರಾಮಾಯಣದಾ ಪುಣ್ಯಕಥೆ, ಕೇಳಿದ ಕಿವಿಗಳು ಪಾಡಿದ ನಾಲಿಗೆ ಪಡೆದವು ಪುಣ್ಯದ ಸಾರ್ಥಕತೆ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಸುಗ್ರಿವನ ಸಖ ವಾನರ ನಾಯಕ ಲೋಕೊದ್ಧಾರಕ ಹನುಮಂತ, ನಿನ್ನನು ಎದುರಿಸಿ ಬದುಕುವರಾರೋ ಭದ್ರಾ ತೀರದ ಹೇ ಹನುಮಂತ "
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಕಪಟ ವೇಶದಿ ದಶಮುಖ ಬಂದು ಸೀತಾ ಹರಣವ ಮಾಡಿದನು ಸೀತೆಯ ಹುಡುಕುವ ಸಾಹಸ ಕಾರ್ಯಕೆ ನಿನ್ನನು ಕಳುಹಿದ ರಾಘವನು "
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಸಾಗರದಾಟಿ ಲಂಕೆಯ ಸೇರಿ ಅಸುರರ ಕೊಂದನು ಯಮಾವತಾರಿ, ಮಾತೆಯ ಕಂಡು ಸಂತಸಗೊಂಡು ರಾಮನ ಮುದ್ರಿದೆ ನೀಡಿದ ಶೌರಿ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಭೀಕರ ಶರದಿಗೆ ಸೇತುವೆ ಕಟ್ಟಿ ಕರೆದನು ಅಸುರರ ಕೈತಟ್ಟಿ, ದುರಳ ಲಂಕೇಶನ ಯಮಪುರಿಗಟ್ಟಿ ಮೆರೆಯುತ ನಿಂತನು ರಾಮನಜಟ್ಟಿ,"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಹೂಮಳೆ ಗರೆಯಿತು ದೇವಲೋಕದಿ ಪಾಡಿದರು ಜನಕೋಟಿ, ತುಂಬಿದ ಹರುಷಕೆ ಚಿರಸುಖಶಾಂತಿ ಸದಾಹನುಮನ ಮಹಿಮೆಗೆ ಸಾಟಿ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ರಘುಕುಲೇಷನು ಪಟ್ಟ ಸ್ವೀಕರಿಸಿ ಕರೆದನು ಹನುಮನ ಪ್ರೀತಿಯಲಿ ವಚನವನಿತ್ತು ಸಲಹುವೆನೆಂದು ಸದಾ ಹನುಮನ ಹೃದಯದಲಿ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಜಯಹನುಮಂತ, ಬಲುಗುಣವಂತ,ನಿಜಬಲವಂತ, ಘನಶಿಲವಂತ ಸ್ಫೂರ್ತಿಯ ನೀಡಿ,ಮಾರ್ಗವ ತೋರೋ  ಪೊರದು ಕಾಪಡೋ ಹೇ ಹನುಮಂತ"
-      ]
-    }
-  ],
-  "translations": {
-    "kn": {
-      "title": "ಹನುಮನೆ ತಂದೆಯೂ",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSerif"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಹನುಮನೆ ತಂದೆಯೂ ಹನುಮನೆ ತಾಯಿಯು ಹನುಮನೆ ಸಕಲವು ಜಗಕೆಲ್ಲ, ",
-            "ಭದ್ರಾತೀರದ ಹನುಮನ ನೆನದರೆ  ಭವ ಭಂದನಗಳ ಭಯವಿಲ್ಲ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ವರ ಗುರು ವಾಲ್ಮೀಕಿಯು ತಾ ರಚಿಸಿದ ರಾಮಾಯಣದಾ ಪುಣ್ಯಕಥೆ, ಕೇಳಿದ ಕಿವಿಗಳು ಪಾಡಿದ ನಾಲಿಗೆ ಪಡೆದವು ಪುಣ್ಯದ ಸಾರ್ಥಕತೆ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಸುಗ್ರಿವನ ಸಖ ವಾನರ ನಾಯಕ ಲೋಕೊದ್ಧಾರಕ ಹನುಮಂತ, ನಿನ್ನನು ಎದುರಿಸಿ ಬದುಕುವರಾರೋ ಭದ್ರಾ ತೀರದ ಹೇ ಹನುಮಂತ "
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಕಪಟ ವೇಶದಿ ದಶಮುಖ ಬಂದು ಸೀತಾ ಹರಣವ ಮಾಡಿದನು ಸೀತೆಯ ಹುಡುಕುವ ಸಾಹಸ ಕಾರ್ಯಕೆ ನಿನ್ನನು ಕಳುಹಿದ ರಾಘವನು "
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಸಾಗರದಾಟಿ ಲಂಕೆಯ ಸೇರಿ ಅಸುರರ ಕೊಂದನು ಯಮಾವತಾರಿ, ಮಾತೆಯ ಕಂಡು ಸಂತಸಗೊಂಡು ರಾಮನ ಮುದ್ರಿದೆ ನೀಡಿದ ಶೌರಿ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಭೀಕರ ಶರದಿಗೆ ಸೇತುವೆ ಕಟ್ಟಿ ಕರೆದನು ಅಸುರರ ಕೈತಟ್ಟಿ, ದುರಳ ಲಂಕೇಶನ ಯಮಪುರಿಗಟ್ಟಿ ಮೆರೆಯುತ ನಿಂತನು ರಾಮನಜಟ್ಟಿ,"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಹೂಮಳೆ ಗರೆಯಿತು ದೇವಲೋಕದಿ ಪಾಡಿದರು ಜನಕೋಟಿ, ತುಂಬಿದ ಹರುಷಕೆ ಚಿರಸುಖಶಾಂತಿ ಸದಾಹನುಮನ ಮಹಿಮೆಗೆ ಸಾಟಿ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ರಘುಕುಲೇಷನು ಪಟ್ಟ ಸ್ವೀಕರಿಸಿ ಕರೆದನು ಹನುಮನ ಪ್ರೀತಿಯಲಿ ವಚನವನಿತ್ತು ಸಲಹುವೆನೆಂದು ಸದಾ ಹನುಮನ ಹೃದಯದಲಿ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಜಯಹನುಮಂತ, ಬಲುಗುಣವಂತ,ನಿಜಬಲವಂತ, ಘನಶಿಲವಂತ ಸ್ಫೂರ್ತಿಯ ನೀಡಿ,ಮಾರ್ಗವ ತೋರೋ  ಪೊರದು ಕಾಪಡೋ ಹೇ ಹನುಮಂತ "
-          ]
-        }
-      ]
-    },
-    "en": {
-      "title": "Hanumane Tandeyu",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSans"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Hanumane Tandeyu, Hanumane Taayiyu Sakalavu Jagakellu,",
             "Bhadraateerada Hanuma Nenadare Bhava Bhandanagala Bhayavilla"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": [
+            "ಹನುಮಂತನೇ ತಂದೆ, ಹನುಮಂತನೇ ತಾಯಿ, ಜಗತ್ತಿಗೆಲ್ಲ ಹನುಮಂತನೇ ಸರ್ವಸ್ವ;",
+            "ಭದ್ರಾತೀರದ ಹನುಮನನ್ನು ನೆನೆದರೆ ಸಂಸಾರ ಬಂಧನಗಳ ಭಯವಿಲ್ಲ."
+          ]
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": [
+            "Hanuman is the father, Hanuman is the mother, and Hanuman is everything to the whole world;",
+            "When one remembers Hanuman of the Bhadra riverbank, there is no fear of worldly bondage."
+          ]
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "start": 23,
+        "end": 36
+      },
+      "text": [
+        "ವರ ಗುರು ವಾಲ್ಮೀಕಿಯು ತಾ ರಚಿಸಿದ ರಾಮಾಯಣದಾ ಪುಣ್ಯಕಥೆ, ಕೇಳಿದ ಕಿವಿಗಳು ಪಾಡಿದ ನಾಲಿಗೆ ಪಡೆದವು ಪುಣ್ಯದ ಸಾರ್ಥಕತೆ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Vara Guru Valmikiyu Ta Rachisida Ramayana Da Punyakathe, Kelida Kivigalu Paadida Naalige Padedavu Punyada Saarthakathe"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": [
+            "ವರಗುರು ವಾಲ್ಮೀಕಿಯವರು ರಚಿಸಿದ ರಾಮಾಯಣದ ಪವಿತ್ರ ಕಥೆಯನ್ನು ಕೇಳಿದ ಕಿವಿಗಳೂ, ಹಾಡಿದ ನಾಲಿಗೆಯೂ ಪುಣ್ಯದ ಸಾರ್ಥಕತೆಯನ್ನು ಪಡೆದವು."
+          ]
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": [
+            "The ears that hear and the tongue that sings the sacred story of the Ramayana composed by the revered sage Valmiki attain the fulfilment of merit."
+          ]
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "start": 37,
+        "end": 58
+      },
+      "text": [
+        "ಸುಗ್ರಿವನ ಸಖ ವಾನರ ನಾಯಕ ಲೋಕೊದ್ಧಾರಕ ಹನುಮಂತ, ನಿನ್ನನು ಎದುರಿಸಿ ಬದುಕುವರಾರೋ ಭದ್ರಾ ತೀರದ ಹೇ ಹನುಮಂತ "
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Sugrivana Sakha Vanara Naayaka Lokoddharaka Hanumanta, NinnaNu Edurisi Badukuvro Bhadraa Teerada He Hanumanta"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": [
+            "ಸುಗ್ರೀವನ ಸ್ನೇಹಿತ, ವಾನರರ ನಾಯಕ, ಲೋಕೋದ್ಧಾರಕನಾದ ಹನುಮಂತನೇ, ನಿನ್ನನ್ನು ಎದುರಿಸಿ ಬದುಕುವವರು ಯಾರು, ಓ ಭದ್ರಾತೀರದ ಹನುಮಂತನೇ?"
+          ]
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": [
+            "O Hanuman of the Bhadra riverbank, friend of Sugriva, leader of the vanaras, and saviour of the world, who can survive by opposing you?"
+          ]
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "start": 58,
+        "end": 78
+      },
+      "text": [
+        "ಕಪಟ ವೇಶದಿ ದಶಮುಖ ಬಂದು ಸೀತಾ ಹರಣವ ಮಾಡಿದನು ಸೀತೆಯ ಹುಡುಕುವ ಸಾಹಸ ಕಾರ್ಯಕೆ ನಿನ್ನನು ಕಳುಹಿದ ರಾಘವನು "
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Kapata Veshadi DashamuKha Bandu Seeta Haranava Maadidanu Seeteya Hudukuva Sahasa Kaaryake NinnaNu Kaluhi Duurad Lankeshana Yamapuri Gattu Merayuta Ninthana Ramanajati,"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": [
+            "ದಶಮುಖನಾದ ರಾವಣನು ಕಪಟವೇಷದಲ್ಲಿ ಬಂದು ಸೀತೆಯನ್ನು ಅಪಹರಿಸಿದನು; ಸೀತೆಯನ್ನು ಹುಡುಕುವ ಸಾಹಸಕಾರ್ಯಕ್ಕೆ ರಾಘವನು ನಿನ್ನನ್ನು ಕಳುಹಿಸಿದನು."
+          ]
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": [
+            "The ten-headed Ravana came in disguise and abducted Sita; Raghava sent you on the daring mission to find her."
+          ]
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "start": 78,
+        "end": 96
+      },
+      "text": [
+        "ಸಾಗರದಾಟಿ ಲಂಕೆಯ ಸೇರಿ ಅಸುರರ ಕೊಂದನು ಯಮಾವತಾರಿ, ಮಾತೆಯ ಕಂಡು ಸಂತಸಗೊಂಡು ರಾಮನ ಮುದ್ರಿದೆ ನೀಡಿದ ಶೌರಿ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Saagaradaati Lankye Seeri Asurar Kondanu Yamaavatar, Maateya Kandu Santasagond Raman Mudride Needida Shaouri"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": [
+            "ಸಾಗರವನ್ನು ದಾಟಿ ಲಂಕೆಗೆ ಸೇರಿ, ಯಮನ ಅವತಾರದಂತೆ ಅಸುರರನ್ನು ಸಂಹರಿಸಿದೆ; ಮಾತೆ ಸೀತೆಯನ್ನು ಕಂಡು ಸಂತಸಗೊಂಡು ರಾಮನ ಮುದ್ರಿಕೆಯನ್ನು ನೀಡಿದೆ."
+          ]
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": [
+            "Crossing the ocean, you reached Lanka and slew the demons like an incarnation of Yama; joyfully meeting Mother Sita, you gave her Rama's signet ring."
+          ]
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "start": 96,
+        "end": 117
+      },
+      "text": [
+        "ಭೀಕರ ಶರದಿಗೆ ಸೇತುವೆ ಕಟ್ಟಿ ಕರೆದನು ಅಸುರರ ಕೈತಟ್ಟಿ, ದುರಳ ಲಂಕೇಶನ ಯಮಪುರಿಗಟ್ಟಿ ಮೆರೆಯುತ ನಿಂತನು ರಾಮನಜಟ್ಟಿ,"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Bheekara Sharadige Setuve Katti Karedanu Asurara Kaitattu, Dural Lankeshana Yamapuri Gattu Merayuta Ninthana Ramanajati,"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": [
+            "ಭೀಕರ ಸಾಗರಕ್ಕೆ ಸೇತುವೆ ಕಟ್ಟಿ, ಅಸುರರನ್ನು ಸೋಲಿಸಲಾಯಿತು; ದುರುಳ ಲಂಕೇಶನನ್ನು ಯಮಪುರಿಗೆ ಕಳುಹಿಸಿ ರಾಮನ ವೀರನು ವಿಜಯಿಯಾಗಿ ನಿಂತನು."
+          ]
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": [
+            "A bridge was built across the fearsome ocean and the demons were defeated; the wicked lord of Lanka was sent to Yama's abode, and Rama's warrior stood triumphant."
+          ]
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "start": 117,
+        "end": 139
+      },
+      "text": [
+        "ಹೂಮಳೆ ಗರೆಯಿತು ದೇವಲೋಕದಿ ಪಾಡಿದರು ಜನಕೋಟಿ, ತುಂಬಿದ ಹರುಷಕೆ ಚಿರಸುಖಶಾಂತಿ ಸದಾಹನುಮನ ಮಹಿಮೆಗೆ ಸಾಟಿ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Hoomale Gareyitu Devalokadi Paadidar JanaKoti, Tumbida Harushake ChiraSukhashanti Sadahanumana Mahimege Saati"
           ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "Raghukuleshanu Pattu Sweekarisida Karedanu Hanumana Preetiyali Vachanavanittu Salahuvendu Sada Hanumana Hrudayadali"
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": [
+            "ದೇವಲೋಕದಲ್ಲಿ ಪುಷ್ಪವೃಷ್ಟಿಯಾಯಿತು, ಕೋಟ್ಯಂತರ ಜನರು ಹಾಡಿದರು; ತುಂಬಿದ ಹರ್ಷ, ಚಿರಸುಖ ಮತ್ತು ಶಾಂತಿಗೆ ಹನುಮನ ಮಹಿಮೆಯೇ ಸಾಟಿ."
           ]
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": [
+            "Flowers showered in the celestial world and millions sang; Hanuman's glory is unmatched in bringing abundant joy, lasting happiness, and peace."
+          ]
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "start": 139,
+        "end": 159
+      },
+      "text": [
+        "ರಘುಕುಲೇಷನು ಪಟ್ಟ ಸ್ವೀಕರಿಸಿ ಕರೆದನು ಹನುಮನ ಪ್ರೀತಿಯಲಿ ವಚನವನಿತ್ತು ಸಲಹುವೆನೆಂದು ಸದಾ ಹನುಮನ ಹೃದಯದಲಿ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Raghukuleshanu Pattu Sweekarisida Karedanu Hanumana Preetiyali Vachanavanittu Salahuvendu Sada Hanumana Hrudayadali"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": [
+            "ರಘುಕುಲದ ಒಡೆಯ ರಾಮನು ಪಟ್ಟವನ್ನು ಸ್ವೀಕರಿಸಿ, ಪ್ರೀತಿಯಿಂದ ಹನುಮನನ್ನು ಕರೆದು, ಸದಾ ಅವನ ಹೃದಯದಲ್ಲಿ ನೆಲೆಸಿ ಕಾಪಾಡುವುದಾಗಿ ವಚನವಿತ್ತನು."
+          ]
+        },
+        "en": {
+          "text": [
+            "After accepting the throne, Rama, lord of the Raghu lineage, lovingly called Hanuman and promised to dwell forever in his heart and protect him."
+          ]
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "start": 159,
+        "end": 182
+      },
+      "text": [
+        "ಜಯಹನುಮಂತ, ಬಲುಗುಣವಂತ,ನಿಜಬಲವಂತ, ಘನಶಿಲವಂತ ಸ್ಫೂರ್ತಿಯ ನೀಡಿ,ಮಾರ್ಗವ ತೋರೋ  ಪೊರದು ಕಾಪಡೋ ಹೇ ಹನುಮಂತ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Jaya Hanumanta, Balugunavanta, Nijabalavanta, Ghanashilavanta Sphurtiya Needi, Maargava Toro Poradu Kaapado He Hanumanta"
           ]
         }
-      ]
+      },
+      "meanings": {
+        "kn": {
+          "text": [
+            "ಜಯವಾಗಲಿ, ಹನುಮಂತನೇ! ಅಪಾರ ಗುಣವುಳ್ಳವನೇ, ನಿಜವಾದ ಬಲವುಳ್ಳವನೇ, ದೃಢಶೀಲನಾದವನೇ, ಸ್ಫೂರ್ತಿ ನೀಡಿ, ಮಾರ್ಗ ತೋರಿ, ಹೋರಾಡಿ ನಮ್ಮನ್ನು ಕಾಪಾಡು."
+          ]
+        },
+        "en": {
+          "text": [
+            "Victory to you, Hanuman! O one of abundant virtues, true strength, and steadfast character, grant us inspiration, show us the way, fight for us, and protect us."
+          ]
+        }
+      }
     }
-  }
+  ]
 }

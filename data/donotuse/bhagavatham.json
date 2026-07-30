@@ -1,19 +1,84 @@
 {
   "title": "ಭಾಗವತಮ್",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "bhagavatham",
+    "title": "ಭಾಗವತಮ್",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ತಾಸಾಮಾವಿರಭೂಚ್ಚೌರಿ: ಸ್ವಯಮಾನ ಮುಖಾಂಬುಜ:।",
         "ಪೀತಾಂಬರಧರ: ಸ್ರಗ್ವೀ ಸಾಕ್ಷಾತ್ ಮನ್ಮಥ ಮನ್ಮಥ: ||"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಯೋಗಿಂದ್ರಾಯ ನಮಸ್ತಸ್ತ್ಮೈ ಶುಕಾಯ ಬ್ರಹ್ಮರೂಪಿಣೇ ।",
         "ಸಂಸಾರ ಸರ್ಪದಷ್ಟಂ ಯೋ ವಿಷ್ಣುರಾತಮಮೂಮುಚತ್"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
+  ]
+}

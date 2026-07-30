@@ -1,327 +1,1422 @@
 {
   "title": "ನಾಮರಾಮಾಯಣಂ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [
+      "en"
+    ],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "shudda-brahma",
+    "title": "ನಾಮರಾಮಾಯಣಂ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶುದ್ಧಬ್ರಹ್ಮಪರಾತ್ಪರ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Shuddha brahma paraatpara Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕಾಲಾತ್ಮಕಪರಮೇಶ್ವರ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Kaalaatmaka parameeshvara Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶೇಷತಲ್ಪಸುಖನಿದ್ರಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "SheeShatalpasukhanidrita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಬ್ರಹ್ಮಾದ್ಯಮರಪ್ರಾರ್ಥಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Brahmaadyamarapraarthita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಚಂಡಕಿರಣಕುಲಮಂಡನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "ChanDakiraNakulamanDana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶ್ರೀಮದ್ದಶರಥನಂದನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Shreemaddasharathanandana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕೌಸಲ್ಯಾಸುಖವರ್ಧನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Kausalyaasukhavardhana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಶ್ವಾಮಿತ್ರಪ್ರಿಯಧನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Vishvaamitrapriyadhana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಘೋರತಾಟಕಾಘಾತುಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "GhorataaTakaaghaatuka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಮಾರೀಚಾದಿನಿಪಾತಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Maareechaadinipaataka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕೌಶಿಕಮಖಸಂರಕ್ಷಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "KaushikamakhasamrakShaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶ್ರೀಮದಹಲ್ಯೋದ್ಧಾರಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Shreemadahalyoddhaaraka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಗೌತಮಮುನಿಸಂಪೂಜಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Gautamamunisampoojita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸುರಮುನಿವರಗಣಸಂಸ್ತುತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "SuramunivaragaNasamstuta Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನಾವಿಕಧಾವಿತಮೃದುಪದ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Naavikadhaavitamrudupada Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಮಿಥಿಲಾಪುರಜನಮೋಹಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Mithilaapurajanamohaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿದೇಹಮಾನಸರಂಜಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Videehamaanasaramjaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ತ್ರ್ಯಂಬಕಕಾರ್ಮುಕಭಂಜಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Tryambakakaarmukabhamjaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸೀತಾರ್ಪಿತವರಮಾಲಿಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Seetaarpitavaramaalika Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕೃತವೈವಾಹಿಕಕೌತುಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Krutavaivaahikakautuka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಭಾರ್ಗವದರ್ಪವಿನಾಶಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Bhaargavadarpavinaashaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶ್ರೀಮದಯೋಧ್ಯಾಪಾಲಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Shreemadayodhyaapaalaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಗಣಿತಗುಣಗಣಭೂಷಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "AgaNitaguNagaNabhooShita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅವನೀತನಯಾಕಾಮಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Avaneetanayaakaamita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ರಾಕಾಚಂದ್ರಸಮಾನನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Raakaachandrasamaanana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪಿತೃವಾಕ್ಯಾಶ್ರಿತಕಾನನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Pitruvaakyaashritakaanana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪ್ರಿಯಗುಹವಿನಿವೇದಿತಪದ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Priyaguhaviniveeditapada Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪ್ರಕ್ಷಾಳಿತನಿಜಮೃದುಪದ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "PrakShaaLitanijamrudupada Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಭರದ್ವಾಜಮುಖಾನಂದಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Bharadvaajamukhaanandaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಚಿತ್ರಕೂಟಾದ್ರಿನಿಕೇತನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "ChitrakooTaadrinikeetana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ದಶರಥಸಂತತಚಿಂತಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Dasharathasantatachintita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕೈಕೇಯೀತನಯಾರ್ಚಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Kaikeeyeetanayaarchita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿರಚಿತನಿಜಪಿತೃಕರ್ಮಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Virachitanijapitrukarmaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಭರತಾರ್ಪಿತನಿಜಪಾದುಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Bharataarpitanijapaaduka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ದಂಡಕ ವನ ಜನಪಾವನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "DanDaka Vana Janapaavana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ದುಷ್ಟವಿರಾಧ ವಿನಾಶನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "DuShTaviraadha Vinaashana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶರಭಂಗ ಸುತೀಕ್ಷ್ಣಾರ್ಚಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Sharabhangga SuteekShNaarchita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಗಸ್ತ್ಯಾನುಗ್ರಹವರ್ಧಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Agastyaanugrahavardhita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಗೃಧ್ರಾಧಿಪಸಂಸೇವಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Grudhraadhipasamseevita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪಂಚವಟೀತಟಸುಸ್ಥಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "PamchavaTeetaTasusthita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶೂರ್ಪಣಖಾರ್ತಿವಿಧಾಯಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "ShoorpaNakhaartividhaayaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಖರದೂಷಣಮುಖಸೂದಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "KharadooShaNamukhasoodaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸೀತಾಪ್ರಿಯಹರಿಣಾನುಗ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "SeetaapriyahariNaanuga Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಮಾರೀಚಾರ್ತಿಕೃತಾಶುಗ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Maareechaartikrutaashuga Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿನಷ್ಟಸೀತಾನ್ವೇಷಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "VinaShTaseetaanveeShaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಗೃಧ್ರಾಧಿಪಗತಿದಾಯಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Grudhraadhipagatidaayaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶಬರೀದತ್ತಫಲಾಶನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Shabareedattaphalaashana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕಬಂಧಬಾಹುಚ್ಛೇದನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Kabandhabaahuchchheedana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಹನುಮತ್ಸೇವಿತ ನಿಜಪದ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Hanumatseevita Nijapada Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನತಸುಗ್ರೀವಾಭೀಷ್ಟದ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "NatasugreevaabheeShTada Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಗರ್ವಿತವಾಲಿಸಂಹಾರಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Garvitavaalisamhaaraka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಾನರದೂತಪ್ರೇಷಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "VaanaradootapreeShaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಹಿತಕರಲಕ್ಷ್ಮಣಸಂಯುತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "HitakaralakShmaNasamyuta Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "subheading",
@@ -329,201 +1424,861 @@
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕಪಿವರಸಂತತಸಂಸ್ಮೃತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Kapivarasantatasamsmruta Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ತದ್ಗತಿವಿಘ್ನಧ್ವಂಸಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Tadgativighnadhvamsaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸೀತಾಪ್ರಾಣಾಧಾರಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "SeetaapraaNaadhaaraka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ದುಷ್ಟದಶಾನನದೂಷಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "DuShTadashaananadooShita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶಿಷ್ಟಹನೂಮದ್ಭೂಷಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "ShiShTahanoomadbhooShita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸೀತಾ ವೇದಿತ ಕಾವನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Seetaa Veedita Kaavana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕೃತಚೂಡಾಮಣಿದರ್ಶನ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "KrutachooDaamaNidarshana Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕಪಿವರವಚನಾಶ್ವಾಸಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Kapivaravachanaashvaasita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ರಾವಣನಿಧನಪ್ರಸ್ಥಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "RaavaNanidhanaprasthita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಾನರಸೈನ್ಯಸಮಾವೃತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Vaanarasainyasamaavruta Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶೋಷಿತಶರದೀಶಾರ್ಥಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "ShoShitasharadeeshaarthita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಭೀಷಣಾಭಯದಾಯಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "VibheeShaNaabhayadaayaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪರ್ವತಸೇತುನಿಬಂಧಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Parvataseetunibandhaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕುಂಭಕರ್ಣಶಿರಶ್ಛೇದಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "KumbhakarNashirashchheedaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ರಾಕ್ಷಸಸಂಘವಿಮರ್ದಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "RaakShasasangghavimardaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಹಿಮಹಿರಾವಣಚಾರಣ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "AhimahiraavaNachaaraNa Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸಂಹೃತದಶಮುಖರಾವಣ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "SamhrutadashamukharaavaNa Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಧಿಭವಮುಖಸುರಸಂಸ್ತುತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Vidhibhavamukhasurasamstuta Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಖಃಸ್ಥಿತದಶರಥವೀಕ್ಷಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "KhahsthitadasharathaveekShita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸೀತಾದರ್ಶನಮೋದಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Seetaadarshanamodita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಭಿಷಿಕ್ತವಿಭೀಷಣನತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "AbhiShiktavibheeShaNanata Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪುಷ್ಪಕಯಾನಾರೋಹಣ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "PuShpakayaanaarohaNa Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಭರದ್ವಾಜಾಭಿನಿಷೇವಣ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "BharadvaajaabhiniSheevaNa Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಭರತಪ್ರಾಣಪ್ರಿಯಕರ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "BharatapraaNapriyakara Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸಾಕೇತಪುರೀಭೂಷಣ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "SaakeetapureebhooShaNa Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸಕಲಸ್ವೀಯಸಮಾನಸ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Sakalasveeyasamaanasa Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ರತ್ನಲಸತ್ಪೀಠಾಸ್ಥಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "RatnalasatpeeThaasthita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪಟ್ಟಾಭಿಷೇಕಾಲಂಕೃತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "PaTTaabhiSheekaalangkruta Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪಾರ್ಥಿವಕುಲಸಮ್ಮಾನಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Paarthivakulasammaanita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಭೀಷಣಾರ್ಪಿತರಂಗಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "VibheeShaNaarpitaranggaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕೀಶಕುಲಾನುಗ್ರಹಕರ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Keeshakulaanugrahakara Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸಕಲಜೀವಸಂರಕ್ಷಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "SakalajeevasamrakShaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸಮಸ್ತಲೋಕಾಧಾರಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Samastalokaadhaaraka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "subheading",
@@ -531,189 +2286,809 @@
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಆಗತಮುನಿಗಣಸಂಸ್ತುತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "AagatamunigaNasamstuta Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಶ್ರುತದಶಕಂಠೋದ್ಭವ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "VishrutadashakanThodbhava Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸಿತಾಲಿಂಗನನಿರ್ವೃತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Sitaalinggananirvruta Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನೀತಿಸುರಕ್ಷಿತಜನಪದ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "NeetisurakShitajanapada Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಪಿನತ್ಯಾಜಿತಜನಕಜ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Vipinatyaajitajanakaja Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕಾರಿತಲವಣಾಸುರವಧ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "KaaritalavaNaasuravadha Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸ್ವರ್ಗತಶಂಬುಕಸಂಸ್ತುತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Svargatashambukasamstuta Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸ್ವತನಯಕುಶಲವನಂದಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Svatanayakushalavanandita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಶ್ವಮೇಧಕ್ರತುದೀಕ್ಷಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "AshvameedhakratudeekShita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕಾಲಾವೇದಿತಸುರಪದ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Kaalaaveeditasurapada Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಆಯೋಧ್ಯಕಜನಮುಕ್ತಿದ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Aayodhyakajanamuktida Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವಿಧಿಮುಖವಿಬುಧಾನಂದಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Vidhimukhavibudhaanandaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ತೇಜೋಮಯನಿಜರೂಪಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Teejomayanijaroopaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸಂಸೃತಿಬಂಧವಿಮೋಚಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Samsrutibandhavimochaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಧರ್ಮಸ್ಥಾಪನತತ್ಪರ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Dharmasthaapanatatpara Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಭಕ್ತಿಪರಾಯಣಮುಕ್ತಿದ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "BhaktiparaayaNamuktida Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸರ್ವಚರಾಚರಪಾಲಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Sarvacharaacharapaalaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸರ್ವಭವಾಮಯವಾರಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Sarvabhavaamayavaaraka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ವೈಕುಂಠಾಲಯಸಂಸ್ಥಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "VaikunThaalayasamsthita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ನಿತ್ಯಾನಂದಪದಸ್ಥಿತ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Nityaanandapadasthita Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ರಾಮ ರಾಮ ಜಯ ರಾಜಾ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Raama Raama Jaya Raajaa Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ರಾಮ ರಾಮ ಜಯ ಸೀತಾ ರಾಮ ||"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Raama Raama Jaya Seetaa Raama ||"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಭಯಹರ ಮಂಗಳ ದಶರಥ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Bhayahara ManggaLa Dasharatha Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಜಯ ಜಯ ಮಂಗಳ ಸೀತಾ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Jaya Jaya ManggaLa Seetaa Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಮಂಗಳಕರ ಜಯ ಮಂಗಳ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "ManggaLakara Jaya ManggaLa Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಸಂಗತಶುಭವಿಭವೋದಯ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Sanggatashubhavibhavodaya Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಆನಂದಾಮೃತವರ್ಷಕ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "AanandaamrutavarShaka Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಆಶ್ರಿತವತ್ಸಲ ಜಯ ಜಯ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Aashritavatsala Jaya Jaya Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ರಘುಪತಿ ರಾಘವ ರಾಜಾ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Raghupati Raaghava Raajaa Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಪತಿತಪಾವನ ಸೀತಾ ರಾಮ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Patitapaavana Seetaa Raama |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಇತಿ ನಾಮ ರಾಮಾಯಣಮ್ |"
-      ]
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
+            "Iti Naama RaamaayaNam |"
+          ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
   ]
 }

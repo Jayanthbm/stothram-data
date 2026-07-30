@@ -1,23 +1,88 @@
 {
   "title": "ಪಾದುಕಾಸಹಸ್ರಂ",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "padukasahasram",
+    "title": "ಪಾದುಕಾಸಹಸ್ರಂ",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಕನಕ ರುಚಿರಾ ಕಾವ್ಯಾಖ್ಯಾತಾ ಶನೈಶ್ಚರಣೋಚಿತಾ",
         "ಶ್ರಿತಗುರುಬುಧಾ ಭಾಸ್ವದ್ರೂಪಾ ದ್ವಿಜಾಧಿಪ ಸೇವಿತಾ",
         "ವಿಹಿತ ವಿಭವಾನಿತ್ಯಂ ವಿಷ್ಟೋ ಪದೇಮಣಿಪಾದುಕೇ",
         "ತ್ವಮಸಿಮಹತಿ: ವಿಶ್ವೇಷಾಂ ನಃ ಶುಭಾಗ್ರಹಮಣ್ಣಲೀ ।।"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     },
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಜಯತಿ ಯತಿರಾಜಸೂಕ್ತಿಃ ಜಯತಿ ಮುಕುಂದಸ್ಯ ಪಾದುಕಾ ಯುಗಳೀ ।",
         "ತದುಭಯ ದನಾಸ್ತ್ರಿವೇದೀಂ ಅವಂಧ್ಯಯಂತೋ ಜಯಂತಿ ಭುವಿ ಸಂತಃ ||",
         "ಸಂತಃ ಶ್ರೀರಂಗ ಪೃಥ್ವೀಶ ಚರಣತ್ರಾಣ ಶೇಖರಾಃ",
         "ಜಯಂತಿ ಭುವನತ್ರಾಣ ಪದಪಂಕಜ ರೇಣವಃ ।।"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
+  ]
+}

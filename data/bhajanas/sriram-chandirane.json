@@ -1,134 +1,184 @@
 {
   "title": "ಶ್ರೀ ರಾಮಚಂದಿರನೆ ಶ್ರೀ ಲೋಲ ಸುಂದರನೆ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [
+      "en"
+    ],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "sriram-chandirane",
+    "title": "ಶ್ರೀ ರಾಮಚಂದಿರನೆ ಶ್ರೀ ಲೋಲ ಸುಂದರನೆ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಶ್ರೀ ರಾಮಚಂದಿರನೆ ಶ್ರೀ ಲೋಲ ಸುಂದರನೆ",
         "ಶ್ರೀಮನ್ನಾರಾಯಣ ರಾಮ್ ರಾಮ್ ರಾಮ್"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ದಶರಥ ಪುತ್ತಿರನೆ ದಶಾರಮಿತ್ತಿರನೆ",
-        "ತಾಟಕ ಸಂಹಾರನೆ ರಾಮ್ ರಾಮ್ ರಾಮ್ ||1||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ವೈಕುಂಠವಾಸನೆ ವನವಿಹಾರನೆ",
-        "ಶೇಷಾದ್ರಿಶಯನನೆ ರಾಮ್ ರಾಮ್ ರಾಮ್ ||2||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಸಾರ ಸುಗುಣ ಶರೀರನೆ, ರಾಮಾಭಿರಾಮನೆ ರಘುಕುಲ ಸೋಮನೆ",
-        "ಜಾನಕೀಯ ವಲ್ಲಭನೆ ರಾಮ್ ರಾಮ್ ರಾಮ್ ||3||"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಪಾಲನೆ ಪರಿಪಾಲನೆ ಗೋಕುಲ ಸುಂದರನೆ ಗೋಪೀಕುಮಾರನೆ",
-        "ಗೋವಿಂದ ರಮಣನೆ ರಾಮ್ ರಾಮ್ ರಾಮ್ ||4||"
-      ]
-    }
-  ],
-  "translations": {
-    "kn": {
-      "title": "ಶ್ರೀ ರಾಮಚಂದಿರನೆ ಶ್ರೀ ಲೋಲ ಸುಂದರನೆ",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSerif"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಶ್ರೀ ರಾಮಚಂದಿರನೆ ಶ್ರೀ ಲೋಲ ಸುಂದರನೆ",
-            "ಶ್ರೀಮನ್ನಾರಾಯಣ ರಾಮ್ ರಾಮ್ ರಾಮ್"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ದಶರಥ ಪುತ್ತಿರನೆ ದಶಾರಮಿತ್ತಿರನೆ",
-            "ತಾಟಕ ಸಂಹಾರನೆ ರಾಮ್ ರಾಮ್ ರಾಮ್ ||1||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ವೈಕುಂಠವಾಸನೆ ವನವಿಹಾರನೆ",
-            "ಶೇಷಾದ್ರಿಶಯನನೆ ರಾಮ್ ರಾಮ್ ರಾಮ್ ||2||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಸಾರ ಸುಗುಣ ಶರೀರನೆ, ರಾಮಾಭಿರಾಮನೆ ರಘುಕುಲ ಸೋಮನೆ",
-            "ಜಾನಕೀಯ ವಲ್ಲಭನೆ ರಾಮ್ ರಾಮ್ ರಾಮ್ ||3||"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಪಾಲನೆ ಪರಿಪಾಲನೆ ಗೋಕುಲ ಸುಂದರನೆ ಗೋಪೀಕುಮಾರನೆ",
-            "ಗೋವಿಂದ ರಮಣನೆ ರಾಮ್ ರಾಮ್ ರಾಮ್ ||4||"
-          ]
-        }
-      ]
-    },
-    "en": {
-      "title": "Sri Ramachandirane Sri Lola Sundarane",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSans"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Sri Ramachandirane Sri Lola Sundarane",
             "Srimannarayana Ram Ram Ram"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ದಶರಥ ಪುತ್ತಿರನೆ ದಶಾರಮಿತ್ತಿರನೆ",
+        "ತಾಟಕ ಸಂಹಾರನೆ ರಾಮ್ ರಾಮ್ ರಾಮ್ ||1||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Dasharatha puttirane Dasharamittirane",
             "Kaataka samhaaranane Ram Ram Ram ||1||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ವೈಕುಂಠವಾಸನೆ ವನವಿಹಾರನೆ",
+        "ಶೇಷಾದ್ರಿಶಯನನೆ ರಾಮ್ ರಾಮ್ ರಾಮ್ ||2||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Vaikunthavaasane Vanavihaarane",
             "Sheshaadri shayanane Ram Ram Ram ||2||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಸಾರ ಸುಗುಣ ಶರೀರನೆ, ರಾಮಾಭಿರಾಮನೆ ರಘುಕುಲ ಸೋಮನೆ",
+        "ಜಾನಕೀಯ ವಲ್ಲಭನೆ ರಾಮ್ ರಾಮ್ ರಾಮ್ ||3||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Saara suguna shareerane, Ramaabhiramane Raghu kula somane",
             "Janakiya vallabhane Ram Ram Ram ||3||"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಪಾಲನೆ ಪರಿಪಾಲನೆ ಗೋಕುಲ ಸುಂದರನೆ ಗೋಪೀಕುಮಾರನೆ",
+        "ಗೋವಿಂದ ರಮಣನೆ ರಾಮ್ ರಾಮ್ ರಾಮ್ ||4||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Paalane Paripaalane Gokula Sundarane Gopikumaarane",
             "Govinda ramane Ram Ram Ram ||4||"
           ]
         }
-      ]
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-  }
+  ]
 }

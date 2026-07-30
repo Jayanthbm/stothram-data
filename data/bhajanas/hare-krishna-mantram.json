@@ -1,101 +1,148 @@
 {
   "title": "ಹರೇ ಕೃಷ್ಣ ಮಂತ್ರಂ",
   "fonts": {
-    "subheading": "NotoSans",
-    "paragraph": "NotoSerif"
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [
+      "en"
+    ],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "hare-krishna-mantram",
+    "title": "ಹರೇ ಕೃಷ್ಣ ಮಂತ್ರಂ",
+    "category": "bhajanas",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
   },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಹರೇ ಕೃಷ್ಣ ಹರೇ ಕೃಷ್ಣ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಕೃಷ್ಣ ಕೃಷ್ಣ ಹರೇ ಹರೇ |"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ಹರೇ ರಾಮ ಹರೇ ರಾಮ"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "lines": [
-        "ರಾಮ ರಾಮ ಹರೇ ಹರೇ ||"
-      ]
-    }
-  ],
-  "translations": {
-    "kn": {
-      "title": "ಹರೇ ಕೃಷ್ಣ ಮಂತ್ರಂ",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSerif"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಹರೇ ಕೃಷ್ಣ ಹರೇ ಕೃಷ್ಣ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಕೃಷ್ಣ ಕೃಷ್ಣ ಹರೇ ಹರೇ |"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ಹರೇ ರಾಮ ಹರೇ ರಾಮ"
-          ]
-        },
-        {
-          "type": "paragraph",
-          "lines": [
-            "ರಾಮ ರಾಮ ಹರೇ ಹರೇ ||"
-          ]
-        }
-      ]
-    },
-    "en": {
-      "title": "Hare Krishna Mantram",
-      "fonts": {
-        "subheading": "NotoSans",
-        "paragraph": "NotoSans"
-      },
-      "content": [
-        {
-          "type": "paragraph",
-          "lines": [
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Hare Krishna Hare Krishna"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಕೃಷ್ಣ ಕೃಷ್ಣ ಹರೇ ಹರೇ |"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Krishna Krishna Hare Hare |"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ಹರೇ ರಾಮ ಹರೇ ರಾಮ"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Hare Rama Hare Rama"
           ]
+        }
+      },
+      "meanings": {
+        "kn": {
+          "text": []
         },
-        {
-          "type": "paragraph",
-          "lines": [
+        "en": {
+          "text": []
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
+        "ರಾಮ ರಾಮ ಹರೇ ಹರೇ ||"
+      ],
+      "transliterations": {
+        "en": {
+          "text": [
             "Rama Rama Hare Hare ||"
           ]
         }
-      ]
+      },
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-  }
+  ]
 }

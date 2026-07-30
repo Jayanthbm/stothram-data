@@ -1,14 +1,65 @@
 {
   "title": "ಶ್ರೀಭಾಷ್ಯಂ",
+  "fonts": {
+    "default": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "kn": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSerif"
+    },
+    "en": {
+      "subheading": "NotoSans",
+      "paragraph": "NotoSans"
+    }
+  },
+  "audio": {
+    "url": ""
+  },
+  "supportedLanguages": {
+    "text": [
+      "kn"
+    ],
+    "transliterations": [],
+    "meanings": [
+      "kn",
+      "en"
+    ]
+  },
+  "defaultLanguage": "kn",
+  "metadata": {
+    "id": "sribhashyam",
+    "title": "ಶ್ರೀಭಾಷ್ಯಂ",
+    "category": "donotuse",
+    "deity": "",
+    "version": 1,
+    "source": "",
+    "composer": ""
+  },
   "content": [
     {
       "type": "paragraph",
-      "lines": [
+      "audio": {
+        "url": null,
+        "start": 0,
+        "end": 0
+      },
+      "text": [
         "ಅಖಿಲಭುವನ ಜನ್ಮಸ್ತೇಮ ಭಂಗಾದಿ ಲೀಲೇ।",
         "ವಿನತ ವಿವಿಧ ಭೂತವ್ರಾತ ರಕ್ಷೆಕ ದೀಕ್ಷೆ ",
         "ಶ್ರುತಿ ಶಿರಸಿ ವಿದೀಪ್ತೇ ಬ್ರಹ್ಮಣಿ ಶ್ರೀನಿವಾಸೇ",
         "ಭವತು ಮಮ ಪರಸ್ಮಿನ್ ಶೇಮುಷೀ ಭಕ್ತಿರೂಪಾ"
-      ]
+      ],
+      "transliterations": {},
+      "meanings": {
+        "kn": {
+          "text": []
+        },
+        "en": {
+          "text": []
+        }
+      }
     }
-      ]
-    }
+  ]
+}
