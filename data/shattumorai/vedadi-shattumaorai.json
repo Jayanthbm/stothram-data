@@ -3,11 +3,11 @@
   "fonts": {
     "default": {
       "subheading": "NudiParijathaBold",
-      "paragraph": "NotoSerif"
+      "paragraph": "NPB"
     },
     "kn": {
       "subheading": "NudiParijathaBold",
-      "paragraph": "NotoSerif"
+      "paragraph": "NPB"
     },
     "en": {
       "subheading": "NotoSans",
