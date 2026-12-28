@@ -2,12 +2,12 @@
   "title": "ಸ್ವಸ್ತಿವಾಚನ(ಆಶೀರ್ವಾದ ವಚನ ಗದ್ಯಮ್)",
   "fonts": {
     "default": {
-      "subheading": "NotoSans",
-      "paragraph": "NotoSerif"
+      "subheading": "NPB",
+      "paragraph": "NPB"
     },
     "kn": {
-      "subheading": "NotoSans",
-      "paragraph": "NotoSerif"
+      "subheading": "NPB",
+      "paragraph": "NPB"
     },
     "en": {
       "subheading": "NotoSans",

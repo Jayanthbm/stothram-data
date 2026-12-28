@@ -2,8 +2,8 @@
   "title": "ವೇದೋಕ್ತ ಆಶೀರ್ವಚನ",
   "fonts": {
     "default": {
-      "subheading": "NotoSans",
-      "paragraph": "NotoSerif"
+      "subheading": "NPB",
+      "paragraph": "NPB"
     },
     "kn": {
       "subheading": "NPB",

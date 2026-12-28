@@ -2,12 +2,12 @@
   "title": "ಶಿರಿಯ ಶಾತ್ತುಮೊರೈ",
   "fonts": {
     "default": {
-      "subheading": "NotoSans",
-      "paragraph": "NotoSerif"
+      "subheading": "NPB",
+      "paragraph": "NPB"
     },
     "kn": {
-      "subheading": "NotoSans",
-      "paragraph": "NotoSerif"
+      "subheading": "NPB",
+      "paragraph": "NPB"
     },
     "en": {
       "subheading": "NotoSans",

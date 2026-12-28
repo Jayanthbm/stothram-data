@@ -2,12 +2,12 @@
   "title": "ತೂಗಿರೆ ರಂಗನ ತೂಗಿರೆ ಕೃಷ್ಣನ",
   "fonts": {
     "default": {
-      "subheading": "NotoSans",
-      "paragraph": "NotoSerif"
+      "subheading": "NPB",
+      "paragraph": "NPB"
     },
     "kn": {
-      "subheading": "NotoSans",
-      "paragraph": "NotoSerif"
+      "subheading": "NPB",
+      "paragraph": "NPB"
     },
     "en": {
       "subheading": "NotoSans",

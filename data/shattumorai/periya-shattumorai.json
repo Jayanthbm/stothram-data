@@ -2,12 +2,12 @@
   "title": "ಪೆರಿಯ ಶಾತ್ತುಮೊರೈ",
   "fonts": {
     "default": {
-      "subheading": "NudiParijathaBold",
-      "paragraph": "NotoSerif"
+      "subheading": "NPB",
+      "paragraph": "NPB"
     },
     "kn": {
-      "subheading": "NudiParijathaBold",
-      "paragraph": "NotoSerif"
+      "subheading": "NPB",
+      "paragraph": "NPB"
     },
     "en": {
       "subheading": "NotoSans",
